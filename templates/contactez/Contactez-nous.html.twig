@@ -1,0 +1,234 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Contactez Nous{% endblock %}
+
+{% block body %}
+{% block header%}
+   {% include "layouts/nav.html.twig" %}
+{% endblock%}
+    
+    <!-- switcher_home -->
+   <section class="switcher_home_contact">
+        <div class="titre_switcher_home_contact">
+            <h1>Contactez-nous étude gratuite de votre projet</h1>
+        </div>
+   </section>
+
+
+
+  <section class="form">
+    <div class="container">
+        <div class="row">
+
+            <!-- Texte gauche -->
+            <div class="col-lg-6 col-md-6 col-12 text-left">
+                <h2>Vous souhaitez faire évoluer</h2>
+                <h3>la gestion de votre entrepôt ?</h3>
+                <p>Un responsable commercial vous contacte sous 48h maximum afin d'étudier précisément vos besoins.</p>
+            </div>
+
+            <!-- Formulaire -->
+            <div class="col-lg-6 col-md-6 col-12">
+
+                {{ form_start(form) }}
+
+                <div class="form-titre">
+                    <h2>Remplissez le formulaire ci-dessous</h2>
+                </div>
+
+                <div class="form-group">
+                    <img src="images/user.png" alt="user" class="img-fluid">
+                    {{ form_widget(form.nomComplet, {
+                        attr: {
+                            class: 'form form-control',
+                            placeholder: 'Votre nom complet...'
+                        }
+                    }) }}
+                </div>
+
+                <div class="form-group">
+                    <img src="images/home.png" alt="societe" class="img-fluid">
+                    {{ form_widget(form.societe, {
+                        attr: {
+                            class: 'form form-control',
+                            placeholder: 'Votre société...'
+                        }
+                    }) }}
+                </div>
+
+                <div class="form-group">
+                    <img src="images/envelope.png" alt="email" class="img-fluid">
+                    {{ form_widget(form.email, {
+                        attr: {
+                            class: 'form form-control',
+                            placeholder: 'Votre email...'
+                        }
+                    }) }}
+                </div>
+
+                <div class="form-group">
+                    <img src="images/device-phone-mobile.png" alt="phone" class="img-fluid">
+                    {{ form_widget(form.telephone, {
+                        attr: {
+                            class: 'form form-control',
+                            placeholder: 'Votre téléphone...'
+                        }
+                    }) }}
+                </div>
+
+                <div class="textarea-group">
+                    <img src="images/pencil.png" alt="pencil" class="img-fluid">
+                    {{ form_widget(form.message, {
+                        attr: {
+                            class: 'form form-control',
+                            placeholder: 'Entrez votre message ici...'
+                        }
+                    }) }}
+                </div>
+
+                <p>Les champs marqués d'une * sont obligatoires</p>
+
+                <div class="form-check">
+                    <input type="checkbox" class="form-check-input" id="check1" required>
+                    <label class="form-check-label" for="check1">
+                        J'accepte le traitement de mes données conformément à la politique de confidentialité.
+                    </label>
+                </div>
+
+                <div class="form-check">
+                    <input type="checkbox" class="form-check-input" id="check2">
+                    <label class="form-check-label" for="check2">
+                        Je souhaite recevoir la newsletter.
+                    </label>
+                </div>
+                <button type="submit" href="{{ path('app_contact')}}">
+                    {{ button_label|default('Envoyer') }}
+                  <img class="img-fluid" src="images/paper-airplane.png" alt="email">
+               </button>
+            
+
+               
+
+                {{ form_end(form) }}
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+  
+
+{% for message in app.flashes('success') %}
+    <div class="alert alert-success">{{ message }}</div>
+{% endfor %}
+<!-- map -->
+   <section class="map">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6 p-0">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d13308.757324264274!2d-7.6936765!3d33.4964509!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda7d363b4f2e12b%3A0x2d618cac811cf77d!2sBKSM!5e0!3m2!1sfr!2sma!4v1750257903643!5m2!1sfr!2sma"></iframe>
+            </div>
+            <div class="col-lg-6 p-0">
+                <div class="text">
+                    <h2>Où trouver BKSM ?</h2>
+                    <ul>
+                        <li><img src="images/Frame-contactez.png" alt="location" class="img-fluid">
+                        <span><b>Siège social BKSM</b>Lotissement Zeina, lot n°1 2 et 3 Bouskoura 15100, Casablanca,Maroc</span></li>
+                        <li><img src="images/phone-contactez.png" alt="" class="img-fluid"><a href="">00212.522.20.79.45</a></li>
+                        <li><img src="images/email-contactez.png" alt="email" class="img-fluid"><a href="">contact@bksm.ma</a></li>
+                    </ul>
+                </div>
+                
+            </div>   
+        </div>
+    </div>
+   </section>
+
+   <section class="actualites">
+    <div class="container">
+        <div class="row">
+            <div class="titre">
+                <div class="col-lg-3">
+                    <h2>Actualités</h2>
+                </div>
+                <div class="col-lg-9">
+                    <a href="{{ path('app_actualites')}}">Voir l'ensemble</a>
+                </div>
+            </div>
+        </div>
+          {% for actualiteS in actualites %}
+            {% if loop.index0 % 3 == 0 %}
+                <div class="row">
+            {% endif %}
+
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="card border-0">
+                    <img class="card-img-top" src="{{ asset('uploads/actualites/' ~ actualiteS.image) }}" alt="Card image cap">
+                    <div class="card-body">
+                        <h5 class="card-title">#PRESS<span>{{ actualiteS.dateCreation|date('d/m/Y') }}</span></h5>
+                        <p class="card-text">{{ actualiteS.contenu|striptags|slice(0, 50) ~ '...' }}</p>
+                        <a  href="{{ path('app_Actualites_show',{'id':actualiteS.id})}}">Lire la suite <img src="images/lien.png" alt="link" class="img-fluid"></a>
+                    </div>
+                </div>
+            </div>
+            {% if loop.index0 % 3 == 2 or loop.last %}
+                </div>
+            {% endif %}
+        {% endfor %}
+            </div>
+            </div>
+        </div>
+        </div>
+   </section>
+<!-- pagination -->
+   <section class="pagination-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-12">
+                    <nav aria-label="navigation">
+                        <ul class="pagination">
+                            <li class="page-item"><a class="page-link" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link" href="#">2</a></li>
+                            <li class="page-item"><a class="page-link" href="#">3</a></li>
+                            <li class="page-item"><a class="page-link" href="#">4</a></li>
+                            <li class="page-item"><a class="page-link" href="#">5</a></li>
+                            <li class="page-item"><a class="page-link" href="#">Suivant <span aria-hidden="true">&raquo;</span></a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+   </section>
+
+
+    <!-- lancer projet -->
+{% block lancer%}
+   {% include "layouts/lancer.html.twig" %}
+{% endblock%}
+    <!-- footer -->
+
+{% block footer%}
+   {% include "layouts/footer.html.twig" %}
+{% endblock%}
+
+
+
+
+
+
+   
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+    
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+   
+{% endblock%}

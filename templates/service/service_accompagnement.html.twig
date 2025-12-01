@@ -1,0 +1,158 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Service accompagnement{% endblock %}
+
+{% block body %}
+{% block header%}
+   {% include "layouts/nav.html.twig" %}
+{% endblock%}
+   <!-- switcher_home -->
+   <section class="service_home">
+      <div class="service_titre_home">
+         <h1>Services</h1>
+      </div>
+   </section>
+   <!-- sous menu -->
+{% block header%}
+   {% include "layouts/menu.html.twig" %}
+{% endblock%}
+   <!-- met à disposition des clients  -->
+   <section class="disposition">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-6">
+               <img src="images/disposition.jpg" alt="disposition" class="img-fluid">
+            </div>
+            <div class="col-lg-6">
+               <div class="disposition-text">
+                  <h2>BKSM met à disposition <span>des clients de BKSM sa hotline !</span></h2>
+                  <ul class="p-0">
+                     <li><img src="images/disposition-list.png" alt="disposition-list" class="img-fluid">Notre service Hotline répond à vos questions par téléphone ou par courrier électronique.</li>
+                     <li><img src="images/disposition-list.png" alt="disposition-list" class="img-fluid">Tous les appels reçus par notre service Hotline sont enregistrés, qualifiés et font l’objet d’un suivi régulier à nos clients lors du traitement. Le client est informé par téléphone ou par mail de la résolution de son problème.</li>
+                     <li><img src="images/disposition-list.png" alt="disposition-list" class="img-fluid">Parce que nous connaissons votre métier, notre équipe se mobilise pour intervenir et prendre en charge toutes demandes dans l’heure.</li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+
+   <!-- ouverture -->
+   <section class="ouverture">
+      <div class="container">
+         <h2>Ouverture de la Hotline <span>Du lundi au vendredi de 9h00 à 12h et de 14h à 18h30 heure marocaine</span></h2>
+      </div>
+   </section>
+
+    <!-- Matériel logistique -->
+   <section class="materiel_logistique">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-6">
+               <img src="images/Materiel-logistique.png" alt="Matériel logistique" class="img-fluid">
+            </div>
+            <div class="col-lg-6">
+               <h2>Matériel logistique</h2>
+               <h3>Avec notre service de matériel de mobilité, <span>vous aurez une solution clé en main pour gérer <span> efficacement vos stocks !</span> </span></h3>
+               <p>Bénéficiez de terminaux performants pour la lecture de codes-barres !<span>Pour assurer une installation 100% opérationnelle, BK Systèmes propose une gamme de matériel de mobilité compatible avec Speed WMS grâce à son partenariat avec la société Datalogic. Ce partenariat nous permet d'offrir à nos clients une solution clé en main en leur fournissant des terminaux mobiles répondant aux différents besoins opérationnels d'un entrepôt.</span></p>
+            </div>
+         </div>
+      </div>
+   </section>
+   <!-- imprimante -->
+   <section class="imprimante">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-6">
+               <img src="images/Imprimante.jpg" alt="Imprimante" class="img-fluid">
+            </div>
+            <div class="col-lg-6">
+               <div class="imprimante-1">
+                  <h2>Imprimante <span>Bénéficiez d'imprimantes d'étiquettes de codes-barres</span></h2>
+                  <p>performantes pour l'identification de chaque produit stocké !</p>
+               </div>
+            </div>
+         </div>
+         <div class="row">
+            <div class="col-lg-12">
+               <div class="imprimante-2">
+                  <p>Avec notre gamme d'imprimantes  compatibles avec Speed WMS, vous pourrez assurer une traçabilité parfaite de votre stock !Pour assurer une traçabilité optimale des produits de votre plateforme logistique, BK Systèmes propose une <span>gamme d'imprimantes</span>compatibles avec <span>Speed WMS</span>de la société <span>Zebra</span>.</p>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+   <!-- robots -->
+   <section class="robots">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-7">
+               <h2>Les robots d'entrepôt logistique <span>L'automatisation de la gestion des entrepôts à l'aide de robots logistique :</span></h2>
+               <p>voici les types de robots qui peuvent se connecter avec Speed WMS !</p>
+            </div>
+            <div class="col-lg-5 ">
+               <img src="images/robots.jpg" alt="Les robots d'entrepôt logistique" class="img-fluid text-end">
+            </div>
+         </div>
+      </div>
+   </section>
+   <!-- type-robots -->
+   <section class="type-robots">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-12">
+               <p>Il existe plusieurs types de robots logistiques conçus pour répondre à différents besoins et tâches spécifiques quel que soit son environnement de travail ou son domaine d'activité au sein de la chaîne d'approvisionnement et de la logistique. L'utilisation de robots dans la gestion des opérations logistiques offre plusieurs avantages pour les entrepôts, prestataires logistiques de type 3PL/4PL, usines et industriels : </p>
+            </div>
+            <div class="col-lg-6 col-md-12">
+               <ul>
+                  <li>
+                     <img src="images/efficacite.png" alt="efficacite" class="img-fluid">
+                     <h3>Efficacité : <span>Les robots logistiques sont capables de travailler en continu et peuvent exécuter des tâches de manière rapide et constante.</span></h3>
+                  </li>
+                  <li>
+                     <img src="images/optimisation.png" alt="optimisation" class="img-fluid">
+                     <h3>Optimisation de l'espace : <span>Avec des robots logistiques, les déplacements au sein de l'entrepôt sont optimisés pour permettre une utilisation efficace des rayonnages et des zones de stockage.</span></h3>
+                  </li>
+               </ul>
+            </div>
+            <div class="col-lg-6 col-md-12">
+               <ul>
+                  <li>
+                     <img src="images/precision.png" alt="precision" class="img-fluid">
+                     <h3>Précision : <span> Les robots apportent une grande précision dans la gestion des stocks, la préparation des commandes, la gestion des approvisionnements et les opérations logistiques</span></h3>
+                  </li>
+                  <li class="precision-robot">
+                     <img src="images/precision-robot.png" alt="precision" class="img-fluid">
+                     <h3>Précision : <span>Les robots apportent une grande précision dans la gestion des stocks, la préparation des commandes, la gestion des approvisionnements et les opérations logistiques</span></h3>
+                  </li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </section>
+   <!-- lancer projet -->
+   <section class="lancer">
+{% block lancer%}
+   {% include "layouts/lancer.html.twig" %}
+{% endblock%}
+
+{% block footer%}
+    {% include "layouts/footer.html.twig" %}
+{% endblock%}
+
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+    
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+
+
+{% endblock%}

@@ -1,0 +1,86 @@
+    {% extends 'base.html.twig'%}
+{% block footer%}
+    <!-- footer -->
+   <footer>
+      <section class="switcher-footer">
+         <div class="container">
+            <div class="row">
+               <div class="col-lg-4">
+                  <img src="{{ asset('images/logo_footer.png') }}" alt="logo-footer" class="img-fluid">
+               </div>
+               <div class="col-lg-8">
+                  <p>Acteur de référance dans l'univers des logiciels dédiés à la logistique, BK systemes intégre les solutions Speed WMS et Foxy APS.</p>
+               </div>
+            </div>
+            <div class="second-row">
+               <div class="row">
+                  <div class="col-lg-3 col-md-6 col-6">
+                     <ul class="first-child">
+                        <li>
+                           <a href="#"><img src="{{ asset('images/location.png') }}" alt="location" class="img-fluid">Lotissement Zeina lot nÂ° 1 Bouskoura 15100 Casablanca Maroc</a>
+                        </li>
+                        <li> <a href=""><img src="{{ asset('images/footer_email.png') }}" alt="location" class="img-fluid">Contact@bksm.ma</a></li>
+                        <li><a href=""><img src="{{ asset('images/phone.png') }}" alt="location" class="img-fluid">00212 522 20 79 45</a></li>
+                     </ul>
+                  </div>
+                  <div class="col-lg-3 col-md-6 col-6">
+                     <ul>
+                        <li><h3>Produits</h3></li>
+                        <li><a href="">Speed WMS</a></li>
+                        <li><a href="">Foxy</a></li>
+                        <li><a href="">Taxy</a></li>
+                        <li><a href="">Solution digitales</a></li>
+                        <li><h3>Référances</h3></li>
+                     </ul> 
+                  </div>
+                  <div class="col-lg-3 col-md-6 col-6">
+                     <ul>
+                        <li><h3>Services</h3></li>
+                        <li><a href="">Intégrateur progiciel</a></li>
+                        <li><a href="">Formation</a></li>
+                        <li><a href="">Audit et consiel</a></li>
+                        <li><a href="">Accompanement SI</a></li>
+                        <li><h3>Carriéres</h3></li>
+                     </ul>                     
+                  </div>
+                  <div class="col-lg-3 col-md-6 col-6">
+                     <ul>
+                        <li><h3>A propos</h3></li>
+                        <li><a href="">Spécialiste du WMS</a></li>
+                        <li><a href="">Nos métiers</a></li>
+                        <li><a href="">Nos partenaires</a></li>
+                        <li><a href="">Secteurs</a></li>
+                        <li><h3>Actualités</h3></li>
+                     </ul>
+                  </div>
+               </div>
+            </div> 
+            <div class="third-row">
+               <div class="row">
+                  <div class="col-lg-6">
+                     <div class="images">
+                        <img src="{{ asset('images/facebook.png') }}" alt="facebook" class="img-fluid">
+                        <img src="{{ asset('images/linkedin.png') }}" alt="linkedin" class="img-fluid">
+                        <img src="{{ asset('images/youtube.png') }}" alt="youtube" class="img-fluid">
+                     </div>                   
+                  </div>
+                  <div class="col-lg-6 text-end">
+                     <a href="{{ path('app_contact')}}"><img class="img-fluid" src="{{ asset('images/email1.png') }}" alt="email">Nous contacter</a>
+                  </div>
+               </div> 
+            </div>  
+            <div class="copyright">
+               <div class="row">
+                  <div class="col-lg-3">
+                     <p>BKSM <img src="{{ asset('images/copyright.png') }}" alt="copyright" class="img-fluid"> Tous droits réservés 2025</p>
+                  </div>
+                  <div class="col-lg-9">
+                     <a href="">POLOTIQUE DE CONFIDENTIALITE / MENTION LEGALES</a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+   </footer>
+
+{% endblock%}

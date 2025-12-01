@@ -1,0 +1,3974 @@
+@font-face {
+    font-family: 'MarkPro';
+    src: url('../fonts/MarkPro.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'MarkMedium';
+    src: url('../fonts/MarkPro-Medium.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'MarkBold';
+    src: url('../fonts/MarkPro-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'MarkLight';
+    src: url('../fonts/MarkPro-Light.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'MarkThin';
+    src: url('../fonts/MarkPro-Thin.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'MarkExtraLight';
+    src: url('../fonts/MarkPro-ExtraLight.woff') format('woff');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ------------------Header------------------*/
+
+header {
+   position: absolute;
+   width: 100%;
+   z-index: 9;
+   padding: 15px 0;
+}
+header.scrolled {
+   background: #1a1a1a;
+   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+header .navbar {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   z-index: 5;
+}
+header .navbar-nav {
+   display: flex;
+   flex-direction: row;
+   gap: 47px;
+   align-items: center;
+}
+header .nav-item {
+   display: flex;
+   align-items: center;
+}
+header .nav-item .nav-link {
+   font-family: 'MarkBold';
+   font-size: 18px;
+   color: #FFFFFF;
+   padding: 0 !important;
+   transition: all 0.3s ease;
+}
+header .nav-item:last-child .nav-link {
+   font-family: 'MarkBold' !important;
+   align-items: center;
+   color: #fff !important;
+   display: inline-flex;
+   background: #75bb21;
+   font-size: 13px !important;
+   justify-content: center;
+   text-decoration: none;
+   padding: 18px 30px !important;
+   transition: all 0.3s ease;
+}
+
+header .nav-item:last-child .nav-link img {
+   padding: 0px 11px 2px 0px;
+}
+/* Offcanvas styling for mobile */
+.offcanvas {
+   background-color: #004366;
+   color: white;
+}
+
+.offcanvas-header {
+   padding: 20px;
+}
+
+.offcanvas-title {
+   font-family: 'MarkBold';
+   color: white;
+}
+
+.offcanvas-body .navbar-nav {
+   flex-direction: column;
+   gap: 0;
+}
+
+.offcanvas-body .nav-item {
+   width: 100%;
+   padding: 15px 20px;
+}
+
+.offcanvas-body .nav-link {
+   font-family: 'MarkBold';
+   font-size: 18px;
+   color: white !important;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.offcanvas-body .nav-item:last-child .nav-link {
+   background-color: #75BB21;
+   padding: 15px 20px !important;
+   border-radius: 8px;
+   justify-content: center;
+   margin-top: 10px;
+}
+
+.navbar-toggler {
+   border: none;
+   padding: 0;
+   width: 40px;
+   height: 40px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+.navbar-toggler:focus {
+   box-shadow: none;
+}
+
+.navbar-toggler-icon {
+   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+@media (max-width:575px){
+   header .navbar-brand img{
+      max-width: 155px;
+   }
+}
+@media (max-width:991px){
+   header .navbar-brand img{
+      max-width: 187px;
+   }
+}
+/* switcher_home section  */
+.switcher_home_produits{
+   background: url('../images/image.png') no-repeat center center;
+   background-size: cover;
+   background-position: center;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+   color: white;
+   padding-top: 80px;
+   height: 700px;
+}
+
+.titre_switcher_home_produits {
+   max-width: 800px;
+   padding: 0 20px;
+}
+
+.switcher_home_produits h1 {
+   font-family: 'MarkBold';
+   font-size: 49px;
+   line-height: 1.2;
+   color: #FFFFFF;
+}
+
+/* marck-img style */
+.circle-email{
+   position: fixed;
+   top: 50%;
+   right: 20px;
+   background-color: #75BB21;
+   padding: 15px;
+   border-radius: 50%;
+   box-shadow: 0px 11px 9px 0px #0000002d;
+   z-index: 99;
+}
+.marck-img{
+   padding: 90px 0 90px 80px ;
+   width: 80%;
+}
+.text-img {
+   padding: 0 0 0 30px;
+}
+.speed-img{
+   padding: 155px 0 19px 0;
+   max-width: 200px;
+}
+.marck-text h2{
+   font-family:'MarkBold';
+   font-size: 40px;
+
+}
+.marck-text p{
+   font-family: 'MarkPro';
+   font-size: 16px;
+   line-height:40px;
+   padding: 20px 0 0 0; 
+}
+/* points-forts */
+.points-forts{
+   background-color: #004366;
+   padding: 100px 0 90px 0;
+}
+.points-forts ul li img{
+   max-width: 90px;
+}
+.points-forts h2{
+   font-family: 'MarkBold';
+   font-size: 36px;
+   color: #75BB21;
+   text-align: center;
+   padding: 0 0 150px 0;
+}
+
+/* icon column */
+
+.icon-column li{
+   width: 19%;
+   text-align: center;
+   display: inline-block;
+   vertical-align: top;
+   margin-bottom: 50px;
+}
+.icon-column h3{
+   font-family: 'MarkBold';
+   font-size: 20px;
+   color: #FFFFFF;
+   margin-top: 30px;
+}
+
+/* solution style */
+
+.solution{
+   background-color: #F3F3F3; 
+}
+/* text style */
+.solution .wms-text h4{
+   color: #75BB21;
+   font-family:'MarkBold';
+   font-size: 30px;
+   padding: 80px 0 0;
+}
+.solution .wms-text p{
+   font-family:'MarkBold';
+   font-size: 35px;  
+}
+/* image style */
+.solution img{
+  position: relative;
+  top: -41px;
+}
+.solution .vactor-switcher{
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+   list-style: none;
+   padding:   40px;
+}
+.solution .vactor-switcher img{
+   display: block;
+   margin: auto;
+}
+.solution .vactor-switcher h3{
+   color: #004366;
+   font-family: 'MarkBold';
+   font-size: 25px;
+   margin: 20px 0 30px;
+   text-align: center;
+}
+.solution .vactor-switcher p{
+   font-family: 'MarkPro';
+   font-size: 16px;
+   padding:2px  0  60px;
+   line-height: 32px;
+}
+/* rapidite style */
+.rapidite{
+   background-color: #ffffff;
+   padding: 104px 0 53px 0;
+}
+.rapidite .img{
+   height: auto;
+   max-width: 100%;
+}
+.rapidite .vectore1{
+   left: 25px;
+   max-width: 60px;
+   top: -35px;
+}
+.rapidite h2{
+   font-family:'MarkBold';
+   color: #5BB540;
+   font-size: 35px;
+   line-height: 45px;
+   padding: 0 90px;
+}
+.rapidite p{
+   font-size: 20px;
+   line-height: 34px;
+   padding: 0 90px;
+}
+.rapidite .img-right {
+   display: flex;
+   justify-content: flex-end;
+}
+.rapidite .image-left img,
+.rapidite .img-right img{
+   max-width: 60px;
+}
+
+/* commandes style */
+.commandes{
+   background-color: #004366;
+   padding: 50px 0;
+}
+.commandes .row{
+   padding-top: 50px;
+   padding-bottom: 50px;
+   align-items: center;
+}
+.commandes h2{
+   font-family:'MarkBold';
+   font-size:30px;
+   color: #75BB21;
+}
+.commandes p{
+   font-family:'MarkPro';
+   font-size:18px;
+   color:#FFFFFF;
+}
+@media (max-width:1199px){
+   .commandes p{
+      font-size: 15px;
+   }
+   .commandes h2 {
+      font-size: 25px;
+   }
+}
+@media (max-width:991px){
+   .commandes .row-maitriser .row,
+   .commandes .row-accroitre .row,
+   .commandes .row-adapter .row{
+      display: flex;
+      flex-direction: column-reverse;
+      padding-top: 23px;
+      padding-bottom: 29px;
+   }
+   .commandes img{
+      display: block;
+      margin: auto;
+   }
+   .commandes p{
+      padding-bottom: 34px;
+   }
+
+}
+/* decouvrez style */
+.decouvrez{
+   padding: 137px 0 27px  0;
+}
+.decouvrez h2,
+.decouvrez_foxy h2
+{
+   font-family: 'MarkBold';
+   font-size: 60px;
+   line-height: 1.4;
+   margin-top: 10px;
+   color: #5BB540;
+}
+.decouvrez_foxy h2 b{
+   color: #E53730;
+}
+.decouvrez h2 span,
+.decouvrez_foxy h2 span{
+   color: #000;
+   display: block;
+   font-size: 35px;
+}
+.decouvrez h2 b,
+.decouvrez_foxy h2 b{
+   display: block;
+   line-height: 1;
+}
+.decouvrez .gradient,
+.decouvrez_foxy .gradient {
+   background: linear-gradient(154deg, #75bb21 9.77%, #004366 98.87%);
+   border-radius: 0 60px;
+   height: 100%;
+   padding: 40px 20px;
+   position: relative;
+}
+.decouvrez h3,
+.decouvrez_foxy h3{
+   color: #fff;
+   font-family: 'MarkBold';
+   font-size: 21px;
+   line-height: 1.2;
+   margin-bottom: 10px;
+   min-height: 50px;
+
+}
+.decouvrez .gradient ul,
+.decouvrez_foxy .gradient ul{
+   padding-left: 22px;
+}
+.decouvrez .gradient ul li,
+.decouvrez_foxy .gradient ul li{
+   font-family: 'MarkPro';
+   font-size: 16px;
+   color: #FFFFFF;
+   line-height: 27px;
+}
+/* responsive */
+@media (max-width:1199px){
+   /* marck */
+   .marck-text p{
+      padding: 0;
+   }
+   .speed-img {
+      padding: 70px 0 19px 0;
+   }
+   .marck-text h2{
+      font-size: 38px;
+   }
+   /* decouvrez */
+   .decouvrez .gradient ul li {
+      font-size: 14px;
+   }
+   .decouvrez h3 {
+      font-size: 18px;
+   }
+
+}
+/* lancer*/
+
+.lancer{
+   background: #004366;
+}
+.lancer img{
+   position: relative;
+   top: -50px;
+}
+.lancer h3{
+   font-family: 'MarkBold';
+   font-size: 40px;
+   padding:23px 0px 9px 0;    
+   color: #FFFFFF;
+}
+.lancer p{
+   font-family: 'MarkPro';
+   font-size: 31px;
+   color: #FFFFFF;
+}
+.lancer a{
+   border: 2px solid #5BB540;
+   color: #5BB540;
+   display: inline-block;
+   font-family: 'MarkBold';
+   font-size: 17px;
+   padding: 18px 30px;
+   text-decoration: none;
+   margin-top: 121px;
+}
+.lancer a img{
+   margin-right: 15px;
+   width: 30px;
+   position: relative;
+   top: 0px;
+}
+@media (max-width:1199px) {
+   .lancer a {
+      font-size: 14px;
+   }
+   .lancer p{
+      font-size: 28px;
+   }
+}
+@media(max-width:991px){
+   .lancer a{
+      margin: 30px 0;
+   }
+}
+/* footer */
+.switcher-footer{
+   background: #1f2e35;
+   padding: 70px 0 21px  0;
+}
+.switcher-footer p{
+   color: #fff;
+   font-family: 'MarkPro';
+   font-size: 20px;
+   line-height: 38px;
+}
+
+.switcher-footer .second-row ul{
+   list-style: none;
+}
+
+.switcher-footer .second-row  ul li a{
+   color: #FFFFFF;
+   text-decoration: none;
+   font-family: 'MarkPro';
+   font-size: 16px;;
+   line-height: 35px;
+
+}
+.switcher-footer .second-row h3{
+   font-family: 'MarkBold';
+   font-size: 29px;
+   color: #75bb21;
+   padding: 10px 0 10px 0;
+}
+.switcher-footer .second-row .first-child {
+   line-height: 52px;
+
+}
+.switcher-footer .second-row .first-child img {
+   padding: 0px 12px 9px 0px;
+   margin-left: -46px;
+}
+.switcher-footer .third-row a{
+   font-family: 'MarkBold' !important;
+   align-items: center;
+   color: #fff !important;
+   display: inline-flex;
+   background: #75bb21;
+   font-size: 16px !important;
+   justify-content: center;
+   text-decoration: none;
+   padding: 18px 30px;
+}
+.switcher-footer .third-row a img{
+   padding: 0 23px 0px 0;
+}
+.switcher-footer .third-row .images {
+   display: flex;
+   flex-direction: row;
+   padding-bottom: 31px;
+
+}
+.switcher-footer .third-row .images img{
+   padding: 0 10px 0;
+}
+.switcher-footer .copyright a{
+   color: #fff;
+   font-family: 'MarkPro';
+   font-size: 10px;
+   text-decoration: none;
+}
+.switcher-footer .copyright p{
+   color: #fff;
+   font-family: 'MarkPro';
+   font-size: 10px;
+}
+/* ------------------------------------------------PRODUIT FOXY STYLE---------------------------------------------------- */
+
+/* switcher_home section  */
+.switcher_home_foxy{
+   height: 100vh;
+   background: url('../images/foxy-image.png') no-repeat center center;
+   background-size: cover;
+   background-position: center;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+   color: white;
+   padding-top: 80px;
+   height: 700px;
+}
+.titre_switcher_home_foxy {
+   max-width: 800px;
+   padding: 0 20px;
+}
+
+.titre_switcher_home_foxy h1 {
+   font-family: 'MarkBold';
+   font-size: 50px;
+   color: #FFFFFF;
+}
+@media (max-width:775px){
+   .titre_switcher_home_foxy h1{
+      font-size: 35px;
+   }
+}
+/* foxy */
+.foxy-progiciel{
+   padding: 82px 0;
+}
+.foxy-progiciel .img-1{
+   width: 80%;
+}
+.foxy-progiciel .foxy-img{
+   padding: 120px 0 29px 0;
+}
+.foxy-progiciel h2{
+   font-family:'MarkBold';
+   font-size: 48px;
+   padding: 0 0 18px 0;
+   color: #000000;
+}
+.foxy-progiciel p{
+   font-family: 'MarkPro';
+   font-size: 16px;
+   color: #3B3B3B;
+   line-height: 40px;
+}
+/* responsive Foxy */
+@media (max-width: 1399px) {
+   .foxy-progiciel h2{
+      font-size: 40px;
+      padding: 0 0 18px 0;
+   }
+   .foxy-progiciel p{
+      font-size: 15px;
+   }
+   .foxy-progiciel .foxy-img {
+    padding: 0 0 19px 0;
+   }
+}
+/* section les points forts de speed WMS  */
+   .points-forts2{
+      background-color: #EEEEEE;
+      padding: 100px 0 90px 0;
+   }
+   .points-forts2 h2{
+      font-family: 'MarkBold';
+      font-size: 36px;
+      color: #E53730;
+      letter-spacing: 8px;
+      text-align: center;
+      padding: 0 0 150px 0;
+   }
+   .points-forts2 ul li{
+      display: inline-block;
+      vertical-align: top;
+      margin-bottom: 50px;
+      width: 19%;
+   }
+   .points-forts2 ul li img{
+      max-width: 90px;
+      display: block;
+      margin: auto;
+   }
+   .points-forts2 h3{
+      font-family: 'MarkBold';
+      font-size: 20px;
+      color: #1D1D1B;
+      margin-top: 30px;
+      text-align: center;
+   }
+
+/* Responsive Points Forts */
+@media (max-width: 1183px){
+   .points-forts2 h3{
+      font-size: 21px;
+   }
+   .points-forts2 h2{
+      padding: 0 0 69px  0;
+   }
+   .points-forts2 img{
+      margin-left: 4px;
+      width: 140px;
+   }
+}
+
+@media (max-width:985px){
+   .points-forts2 img{
+      width: 124px;
+      margin-left: 36px;
+   }
+   .points-forts2 h3{
+      font-size: 20px;
+      margin-top: 30px;
+   }
+   .points-forts2 ul li{
+      width: 32%;
+   }
+    .points-forts2 h2{
+      font-size: 31px;
+    }
+}
+
+@media (max-width:761px){
+   .points-forts2 img{
+      width: 138px;
+   }
+   .points-forts2 h3{
+      font-size: 17px;
+      margin-top: 37px;
+      margin-left: -54px;
+   }
+   .points-forts2 ul li{
+      width: 49%;
+   }
+}
+@media (max-width: 575px){
+   .points-forts2 img{
+      width: 130px;
+   }
+   .points-forts2 h3{
+      font-size: 14px;
+      margin-top: 33px;
+   }
+   .points-forts2 ul li{
+      width: 49%;
+   }
+}
+/* fonctionnalites section */
+.fonctionnalites{
+   background-color: #F3F3F3;
+   padding: 42px 0 90px 0;
+}
+.fonctionnalites .fonctionnalites-1 h2{
+   font-family: 'MarkBold';
+   font-size: 41px;
+   color: #E53730;
+   padding: 0 0 15px 0;
+}
+.fonctionnalites .fonctionnalites-1 h3{
+   font-family: 'MarkBold';
+   font-size: 22px;
+   line-height: 40px;
+}
+.fonctionnalites .fonctionnalites-1 p{
+   font-family: 'MarkPro';
+   font-size: 16px;
+   line-height: 40px;
+}
+.fonctionnalites .fonctionnalites-1 img{
+   position: relative;
+   top: -89px;
+   width: 80%;
+   object-fit: cover;
+}
+.fonctionnalites .fonctionnalites-2 h2{
+   font-family: 'MarkPro';
+   font-size: 40px;
+   color: #004366;
+   line-height: 48px;
+   text-align: center;
+   padding: 0 69px 18px 0;
+}
+.fonctionnalites .fonctionnalites-2 h2 span{
+   font-family: 'MarkBold';
+   font-size: 40px;
+   line-height: 48px;
+}
+.fonctionnalites .fonctionnalites-2 ul {
+   list-style: none; 
+  padding: 0;
+  margin: 0;
+}
+.fonctionnalites .fonctionnalites-2 ul li{
+   font-family: 'MarkMedium' ;
+   font-size: 16px;
+   display: flex;     
+   align-items: flex-start;
+   margin-bottom: 0.5rem;
+}
+.fonctionnalites .fonctionnalites-2 ul li img{
+   padding: 0px 22px 0 0px;
+}
+/* Responsive fonctionnalites */
+@media (max-width: 1183px){
+   .fonctionnalites .fonctionnalites-2 h2{
+      padding: 56px 69px 18px 0;
+      margin-top: -34px;
+
+   }
+   .fonctionnalites-2 ul li img {
+      padding: 0px 5px 0 0px;
+   }
+   .fonctionnalites .fonctionnalites-2 ul li{
+      font-size: 14px;
+   }
+}
+@media (max-width:985px){
+   .fonctionnalites .fonctionnalites-1 img{
+      width: 460px;
+   } 
+   .fonctionnalites .fonctionnalites-2 h2{
+      font-size: 30px;
+      padding: 63px 0 14px 0;
+   }
+   .fonctionnalites .fonctionnalites-1 h3{
+      font-size: 19px;
+   }
+   .fonctionnalites .fonctionnalites-1 p{
+      font-size: 21px;
+   }
+}
+@media (max-width:761px){
+   .fonctionnalites .fonctionnalites-1 img{
+      width: 342px;
+      top: auto;
+      padding: 0 0 49px 0;
+   }
+   .fonctionnalites .fonctionnalites-1 h2{
+      font-size: 32px;
+      padding: 0 0 14px 0;
+      margin-top: -22px;
+   }
+   .fonctionnalites .fonctionnalites-1 h3{
+      font-size: 21px;
+      padding: 0 0 10px 0;
+   }
+   .fonctionnalites .fonctionnalites-1 p{
+      font-size: 23px;
+      padding: 0 0 39px 0;
+   }
+}
+@media (max-width: 575px){
+    .fonctionnalites .fonctionnalites-1 h2{
+      font-size: 27px;
+      text-align: center;
+   }
+   .fonctionnalites .fonctionnalites-1 h3 {
+      font-size: 20px;
+      padding: 0 0 10px 0;
+      text-align: center;
+   }
+   .fonctionnalites .fonctionnalites-1 p {
+      font-size: 20px;
+      padding: 0 0 39px 0;
+      text-align: center;
+   }
+    .fonctionnalites .fonctionnalites-1 img{
+      width: 342px;
+      display: block; 
+      margin: auto; 
+      padding: 0 0 49px 0;
+   }
+   .fonctionnalites .fonctionnalites-2 ul li{
+      margin-left: 42px;
+   }
+}
+@media (max-width:991px){
+   .fonctionnalites .fonctionnalites-1 .row{
+      display: flex;
+      flex-direction: column-reverse;
+   }
+}
+/* technologies */
+.technologies{
+   padding: 90px 0 104px  0;
+}
+.technologies h2{
+   font-family: 'MarkBold';
+   font-size: 40px;
+   line-height: 60px;
+   color: #004366;
+   padding: 0 0 7px 0;
+}
+.technologies p{
+   font-family: 'MarkPro';
+   font-size: 18px;
+   color: #3B3B3B;
+   padding: 0 0 53px 0;
+}
+.technologies .list-images li {
+   list-style: none;
+   display: inline-block;
+   vertical-align: top;
+   margin-bottom: 54px;
+   width: 32%;
+}
+.technologies .list-images li h3{
+   font-family: 'MarkBold';
+   font-size: 20px;
+   line-height: 36px;
+   color: #000000;
+   padding: 32px 0 0 0;
+}
+.technologies .technologies-2 h3 span{
+   font-family: 'MarkBold';
+   font-size: 30px;
+   color: #1D1D1B;
+   line-height: 66px;
+   display: block; 
+   margin: 0;
+}
+.technologies .technologies-2 h3{
+   font-family: 'MarkBold';
+   font-size: 55px;
+   color: #E53730;
+   line-height: 81px;
+}
+.technologies .technologies-2 ul{
+   list-style: none; 
+   padding: 0;
+   margin: 0;
+}
+.technologies .technologies-2 ul li{
+   font-family: 'MarkPro' ;
+   font-size: 20px;
+   color: #3B3B3B;
+   line-height: 87px;
+}
+.technologies .technologies-2 ul li img{
+   padding: 0px 22px 0 0px;
+   width: 41px;
+}
+.technologies .list-images li img{
+   max-width: 90px;
+}
+/* responsive technologies */
+@media (max-width:991px){
+   .technologies h2{
+      padding: 43px 0 7px 0;
+   }
+   .technologies .technologies-2 .row{
+      display: flex;
+      flex-direction: column;
+   }
+}
+/* benefices */
+.benefices{
+   padding: 0 0 90px 0;
+}
+.benefices .left {
+  background-color: #004366;
+  color: #FFFFFF;
+  min-height: 490px;
+}
+.benefices .right {
+  background: url('../images/benefice.jpg') no-repeat center/cover;
+  min-height: 490px;
+}
+.benefices .left h2{
+   font-family: 'MarkBold';
+   font-size: 48px;
+   line-height: 60px;
+   color: #E53730;
+   padding: 0px 0 10px 0;
+   margin-top: -33px;
+}
+.benefices .left ul li {
+   font-family: 'MarkPro';
+   font-size: 20px;
+   list-style: none;
+   line-height: 48px;
+}
+.benefices .left ul li img{
+   padding: 0 26px 0 0;
+}
+@media(max-width:528px){
+   .benefices .left ul li {
+      font-size: 9px;
+   }
+}
+
+/* responsive */
+
+@media (max-width: 1183px){
+   .benefices .left h2 {
+      font-size: 48px;
+   }
+   .benefices .left ul li{
+      font-size: 15px;
+   }
+}
+@media (max-width:985px){    
+   .benefices .left h2 {
+      font-size: 44px;
+   }
+   .benefices .left ul li {
+      font-size: 12px;
+   }
+}
+@media (max-width:761px){
+   .benefices .left h2 {
+      font-size: 36px;
+      margin-top: -67px;
+      margin-left: -6px;
+   }
+   .benefices .left ul li {
+      font-size: 11px;
+      /* margin-top: -34px; */
+      margin-left: -34px;
+   }
+}
+@media (max-width: 575px){
+   .benefices .left h2 {
+      font-size: 36px;
+      margin-top: -11px;
+      margin-left: -6px;
+   }
+   .benefices .left {
+      min-height: 407px;
+   }
+   .benefices .right {
+      min-height: 390px;
+   }
+}
+/* decouvrez style */
+.decouvrez_foxy{
+   padding: 0  0 80px 0;
+}
+.decouvrez_foxy .gradient {
+   background: linear-gradient(#E53730, #732A33);
+}
+
+/* --------------------------------------------------------------------------------------------TAXY PAGE STYLE----------------------------------------------------------------------------------- */
+/* switcher_home section  */
+.switcher_home_taxy{
+   height: 100vh;
+   background: url('../images/taxy-header.png') no-repeat center center;
+   background-size: cover;
+   background-position: center;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+   color: white;
+   padding-top: 80px;
+   height: 700px;
+}
+
+.titre_switcher_home_taxy {
+   max-width: 800px;
+   padding: 0 20px;
+}
+
+.switcher_home_taxy h1 {
+   font-family: 'MarkBold';
+   font-size: 53px;
+   color: #FFFFFF;
+}
+.taxy{
+   padding: 82px 0;
+}
+.taxy .taxy-img{
+   padding: 58px 0 29px 0;
+}
+.taxy h2{
+   font-family:'MarkBold';
+   font-size: 48px;
+   padding: 0 0 18px 0;
+   color: #000000;
+}
+.taxy p{
+   font-family: 'MarkPro';
+   font-size: 16px;
+   color: #3B3B3B;
+   line-height: 40px;
+}
+/* responsive Foxy */
+@media (max-width: 1183px) {
+   .taxy .taxy-img{
+      padding: 19px 0 21px 0;
+   }
+   .taxy h2{
+      font-size: 36px;
+      padding: 0 0 27px 0;
+   }
+   .taxy .taxy_second_paragraphe{
+      padding: 20px 0 20px 0;
+   }
+   .taxy p{
+      font-family: 'MarkPro';
+      font-size: 16px;
+      line-height: 30px;
+   }
+}
+
+@media (max-width:985px){
+   .taxy .taxy-image-logo {
+      width: 383px;
+   }
+   .taxy .taxy-img {
+      padding: 30px 0 26px 0;
+   }
+   .taxy h2 {
+      font-size: 36px;
+      padding: 0 0 31px 0;
+   }
+}
+@media (max-width: 761px){
+   .taxy .taxy-img {
+      padding: 43px 0 34px 0;
+   }
+}
+@media (max-width:575px){
+   .taxy .taxy-img {
+      display: block;
+      margin: auto;
+      width: 264px;
+   }
+   .taxy .taxy-image-logo {
+      width: 339px;
+      display: block;
+      margin: auto;
+   }
+   .taxy h2 {
+      font-size: 25px;
+      text-align: center;
+   }
+   .taxy p {
+      margin-left: 1;
+      font-size: 14px;
+    }
+}
+/* fonctionnement */
+.fonctionnement{
+   padding: 86px 0;
+   background: #EEEEEE;
+}
+.fonctionnement h2{
+   font-family: 'MarkBold';
+   font-size: 48px;
+   line-height: 60px;
+   text-align: center;
+   color: #044063;
+}
+.fonctionnement .row{
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+   list-style: none;
+   padding:   40px;
+}
+.fonctionnement h3{
+   font-family: 'MarkBold';
+   font-size: 18px;
+   line-height: 27px;
+   color: #1D1D1B;
+   padding: 0 0 0 114px;
+
+}
+.fonctionnement img{
+   padding: 93px  0 30px 69px;
+   display: block;
+   margin: auto;
+}
+/* responsive */
+@media (max-width: 1183px) {
+   .fonctionnement .row{
+      padding: 0;
+   }
+   .fonctionnement h3{
+      font-size: 15px;
+      padding: 0 0 0 67px;
+   }
+   .fonctionnement img {
+    padding: 93px 0 30px 25px;
+   }
+}
+@media (max-width:985px){
+   .fonctionnement .row{
+      padding: 0;
+   }
+   .fonctionnement h3 {
+      font-size: 19px;
+      padding: 0 0 0 41px;
+    }
+   .fonctionnement img {
+      padding: 93px 0 30px 22px;
+      width: 99px;
+      }
+   .fonctionnement h2 {
+      font-size: 44px;
+   }
+}
+@media (max-width: 761px){
+   .fonctionnement h2 {
+      font-size: 39px;
+   }
+   .fonctionnement img {
+      padding: 88px 0 30px 0px;
+      width: 69px;
+   }
+   .fonctionnement h3 {
+      font-size: 16px;
+      padding: 0 0 0 13px;
+   }
+}
+@media (max-width:575px){
+   .fonctionnement h3 {
+      font-size: 14px;
+      padding: 0 0 0 17px;
+   }
+   .fonctionnement h2 {
+      font-size: 35px;
+   }
+}
+@media (max-width: 761px) {
+  .decouvrez img {
+    max-width: 185px;
+  }
+  .decouvrez h3 {
+    font-size: 20px;
+    padding: 20px 0 0 15px;
+  }
+  .decouvrez .gradient{
+   width: 300px;
+  }
+}
+/* decouvrez */
+.decouvrez_taxy{
+   padding: 137px 0 137px  0;
+}
+.decouvrez_taxy h4{
+   font-family: 'MarkBold';
+   font-size: 48px;
+   padding: 7px 0 0 0;;
+   color: #1D1D1B;
+}
+.decouvrez_taxy p{
+   font-family: 'MarkBold';
+   font-size: 96px;
+   color: #044063; 
+}
+.decouvrez_taxy .gradient {
+   border-top-right-radius:63px;
+   border-bottom-left-radius:63px;
+   background: linear-gradient(#044063, #0E5984);
+   height: 258px;
+   padding: 0 0 27px 0;
+}
+.decouvrez_taxy h3{
+   font-family: 'MarkBold';
+   font-size: 24px;
+   line-height: 36px;
+   color: #FFFFFF;
+   padding: 38px 0px 0 23px;
+}
+.decouvrez_taxy.decouvrez_taxy_row{
+   display: flex;
+   justify-content: flex-end;
+}
+/* responsive */
+@media (max-width: 1183px){
+   .decouvrez_taxy img {
+      max-width: 208px;
+   }
+   .decouvrez_taxy h4,
+   .decouvrez_taxy p {
+      font-size: 37px;
+  }
+  .decouvrez_taxy h3 {
+    font-size: 17px;
+    padding: 38px 0px 0 16px;
+   }
+   .decouvrez_taxy .gradient{
+      height: 223px;
+   }
+}
+@media (max-width:985px){
+   .decouvrez_taxy{
+      padding: 137px 0 60px 0;
+   }
+   .decouvrez_taxy img {
+      margin: auto;
+      display: block;
+   }
+   .decouvrez_taxy h4 {
+      font-size: 43px;
+      text-align: center;
+   }
+   .decouvrez_taxy p {
+      font-size: 83px;
+      text-align: center;
+   }
+   .decouvrez_taxy .decouvrez_taxy_row_1{
+      margin-top: 30px;
+   }
+}
+@media (max-width: 761px){
+   .decouvrez_taxy h3 {
+      font-size: 15px; 
+   }
+   .decouvrez_taxy .gradient{
+      width: 392px;
+      display: block;
+      margin: auto;
+      margin-top: 10px;
+      text-align: center;
+      height: 177px;
+   }
+   .decouvrez_taxy .decouvrez_taxy_row_1{
+      margin-top: 0;
+   }
+   .decouvrez_taxy h3 {
+      font-size: 18px;
+      display: flex;
+      justify-content: center;
+}
+}
+@media (max-width:575px){
+   .decouvrez_taxy h3 {
+      font-size: 23px;
+   }
+}
+/* ------------------------------------contactez-nous-page---------------------------------------- */
+/* switcher_home section  */
+.switcher_home_contact{
+   height: 100vh;
+   background: url('../images/Contactez-nous.png') no-repeat center center;
+   background-size: cover;
+   background-position: center;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+   color: #FFFFFF;
+   padding-top: 80px;
+   height: 700px;
+}
+.titre_switcher_home_contact {
+   max-width: 800px;
+   padding: 0 20px;
+}
+.switcher_home_contact h1 {
+   font-family: 'MarkBold';
+   font-size: 64px;
+   color: #FFFFFF;
+   text-align: center;
+}
+/* Responsive header */
+@media(max-width:991px){
+   .switcher_home_contact h1{
+      font-size: 47px;
+   }
+}
+@media(max-width:575px){
+   .switcher_home_contact h1{
+      font-size: 36px;
+   }
+}
+/* form */
+
+.form{
+   padding: 140px 0 120px 0;
+}
+.form h2{
+   font-family: 'MarkBold';
+   font-size: 50px;
+   line-height: 72px;
+   color: #000000;
+}
+.form h3{
+   font-family: 'MarkBold';
+   font-size: 36px;
+   color: #75BB21;
+   padding: 0 0 15px 0;
+}
+.form p{
+   font-family: 'MarkPro';
+   font-size: 24px;
+   color: #000000;
+}
+.form .form-group input ,
+.form .textarea-group textarea
+ {
+   border-style: none;
+   padding-left: 49px;
+}
+.form .form-group input:focus ,
+.form .textarea-group textarea:focus{
+   outline: none !important;
+   box-shadow: none;
+}
+.form .form-group:hover ,
+.form .textarea-group:hover{
+    border-bottom: 2px solid #75BB21;
+}
+.form .form-group ,
+.form .textarea-group 
+{
+   border: none; 
+   border-bottom: 1px solid #94A3B8; 
+   outline: none; 
+   padding: 0 0 13px 0;
+  
+}
+
+.form .textarea-group {
+   padding: 0 0 44px 0;
+
+}
+.form .form-group img ,
+.form .textarea-group img{
+   position: relative;
+   top: 27px;
+   margin-left: 9px;
+}
+.form form p{
+   font-family: 'MarkPro';
+   font-size: 12px;
+   padding: 20px 0 0 0;
+}
+.form .form-check label{
+   font-family: 'MarkLight'; ;
+   font-size: 11px;
+}
+.form .form-check input{
+   background-color: #EEEEEE;
+}
+.form .form-check input:checked{
+   background-color: #75bb21;
+}
+.form .form-titre h2 {
+   font-family:'MarkMedium' ;
+   font-size: 36px;
+   color: #000000;
+   line-height: 50px;
+   padding: 0 0 27px 0;
+}
+
+
+.form button{
+   font-family: 'MarkBold';
+   font-size: 18px;
+   background: #75bb21;
+   color: #FFFFFF;
+   padding: 21px 39px;
+   display: inline-block;
+   text-decoration: none;
+   margin-top: 52px;
+   align-items: center;
+}
+.form button img{
+   padding: 0 23px 0px 0;
+}
+
+
+/* responsive */
+@media (max-width: 991px){
+   .form .form-titre h2{
+      font-size: 26px;
+      padding: 0;
+   }
+   .form h2 {
+      font-size: 41px;
+      line-height: 63px;
+   }
+   .form h3{
+      font-size: 36px;
+   }
+   .form p {
+      font-size: 18px;
+   }
+}
+@media (max-width:767px){
+   .form h3 {
+      font-size: 35px;
+   }
+   .form .form-titre h2 {
+      padding: 22px 0 27px 0;
+   }
+   .form h2{
+      font-size: 52px;
+   }
+}
+@media (max-width: 575px){
+   .form h3 {
+      font-size: 29px;
+      text-align: center;
+   }  
+   .form h2 {
+      font-size: 32px;
+      text-align: center;
+   }
+   .form p {
+      text-align: center;
+      font-size: 19px;
+   }
+   .form .form-group input, 
+   .form .textarea-group textarea{
+      width: 332px;
+   }
+   .form {
+      padding: 140px 0 66px 0;
+   }
+   .actualites .card {
+      width: 23rem;
+   }
+}
+/* maps */
+.map .text{
+   background-color: #004366;
+   padding: 98px;
+}
+.map h2{
+   font-family: 'MarkBold';
+   font-size: 48px;
+   line-height: 60px;
+   color: #75BB21;
+}
+.map ul{
+   list-style: none;
+}
+.map ul li{
+   padding-top: 50px;
+}
+.map ul li ,
+.map ul li a{
+   font-family: 'MarkBold';
+   font-size: 18px;
+   line-height: 40px;
+   color: #FFFFFF;
+   text-decoration: none;        
+   display: flex;
+   align-items: self-start;
+}
+.map ul li span{
+   font-family: 'MarkPro';
+   display: block;        
+  text-indent: 0;         
+}
+.map iframe{
+   height: 100%;
+   width: 100%;
+   border:0
+}
+.map ul li img{
+   padding-right: 20px;
+}
+@media (max-width:1399px){
+   .map .text{
+      padding: 65px;
+   }
+}
+@media (max-width: 1199px){
+   .map h2{
+      font-size: 38px;
+      text-align: center;
+   }
+   .map iframe{
+      height: 82%;
+   }
+   .map .text {
+      padding: 90px 0 90px 0;
+      margin-bottom: 127px;
+   }
+}
+
+@media (max-width: 991px){
+   .map .text {
+      padding: 50px 0 21px 0;
+      margin-bottom: 132px;
+   }
+   .map h2 {
+      font-size: 30px;
+      text-align: center;
+   }
+}
+@media (max-width: 575px){
+   .map iframe {
+      height: 300px;
+      width: 100%;
+   }
+}
+/* actualites */
+
+.actualites{
+   padding: 100px 0 100px 0;
+}
+.actualites  h2{
+   font-family: 'MarkBold';
+   font-size: 50px;
+   color: #004366;
+}
+.actualites .titre{
+   display: flex;
+   align-items: center;
+   margin-bottom: 30px;
+}
+.actualites .titre a{
+   border: 2px solid #75BB21;
+   font-family: 'MarkBold';
+   font-size: 14px;
+   color: #75bb21;
+   padding: 13px 25px;
+   display: inline-block;
+   text-decoration: none;
+   /* align-items: center; */
+   margin-bottom: 0;
+}
+.actualites .card .card-body .card-title a {
+   font-family: 'MarkMedium';
+   font-size: 16px;
+   color: #004367;
+   text-decoration: none;
+}
+.actualites .card .card-body h5{
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+}
+.actualites .card .card-body .card-title p{
+   font-family: 'MarkMedium';
+   font-size: 13px;
+   color: #75BB21;
+   margin: 0;
+   padding: 0;
+}
+.actualites .card .card-body p{
+   font-family: 'MarkMedium';
+   font-size: 21px;
+   color: #000000;
+   line-height: 100%;
+}
+.actualites .card .card-body a {
+   font-family: 'MarkMedium';
+   font-size: 18px;
+   color: #75BB21;
+   text-decoration: none;
+}
+.actualites .card .card-body a span{
+   width: 30px;
+}
+
+/* actualites responsive */
+
+@media (max-width: 1199px){
+   .actualites .titre h2 {
+      font-size: 30px;
+      padding-right: 56px;
+   }
+   .actualites .card .card-body p{
+          font-size: 17px;
+   }
+}
+
+@media (max-width: 991px){
+   .card{
+      padding: 30px 0 0 0;
+   }
+}
+@media (max-width:767px){
+   .actualites .card .card-body p {
+      font-size: 17px;
+      padding: 10px 0 0 0;
+   }
+}
+
+@media (max-width: 575px){
+   .card{
+      width: 30rem;
+      padding: 30px 0 0 0;
+      margin: auto;
+   }
+   .actualites h2{
+      text-align: center;
+      font-size: 30px;
+   }
+}
+
+/* pagination */
+.pagination-section ul {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   padding: 0 0 68px 0;
+}
+.pagination-section ul li a{
+   font-family: 'MarkMedium';
+   font-size: 14px;
+   color: #004366;
+   border: none;
+}
+
+
+/* --------------------------------------------------------------------------------------------------------------service_page_style------------------------------------------------------------------------------------------------------------------------------------ */
+
+/* switcher_home section  */
+.service_switcher_home {
+   height: 100vh;
+   background: url('../service-image.png') no-repeat center center;
+   background-size: cover;
+   background-position: center;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+   color: white;
+   padding-top: 80px;
+   height: 700px;
+}
+
+.service_titre_switcher_home {
+   max-width: 800px;
+   padding: 0 20px;
+}
+
+.service_switcher_home h1 {
+   font-family: 'MarkBold';
+   font-size: 64px;
+   color: #FFFFFF;
+}
+/* sous-menu */
+.sous-menu{
+   padding: 40px 0 100px 0;
+}
+.sous-menu nav ul {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   margin: auto;
+   list-style: none;
+   flex-direction: row;
+   padding-bottom: 30px;
+   border-bottom: 2px solid #C7DCF5;
+   width: 100%;
+}
+.sous-menu nav ul li a{
+   text-decoration: none;
+   position: relative;
+   font-family: 'MarkLight';
+   font-size: 24px;
+   line-height: 32px;
+   color: #000000;
+   padding: 0 10px;
+}
+.sous-menu nav ul li a:after{
+   content: "";
+   position: absolute;
+   background-color: #75BB21;
+   height: 3px;
+   width: 0;
+   left: 3px;
+   z-index: 5;
+   bottom: -36px;
+   transition: 0.3s;
+}
+.sous-menu nav ul li a:hover:after{
+   width: 100%;
+}
+.sous-menu nav ul li a:hover{
+   font-family: 'MarkBold';
+}
+.sous-menu .menu_pages_mobile select{
+   border: none;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   margin: auto;
+   list-style: none;
+   flex-direction: row;
+   padding-bottom: 30px;
+   border-bottom: 2px solid #C7DCF5;
+   width: 100%;
+   font-family: 'MarkLight';
+   font-size: 24px;
+}
+.sous-menu .menu_pages_mobile select:focus{
+   outline: none !important;
+   box-shadow: none;
+}
+.sous-menu .menu_pages_mobile select option{
+   text-decoration: none;
+   position: relative;
+   font-family: 'MarkLight';
+   font-size: 24px;
+   line-height: 32px;
+   color: #000000;
+   padding: 0 10px;
+}
+
+
+
+/* formation */
+.formation{
+   padding: 110px 0;
+}
+.formation h2 {
+   font-family: 'MarkBold';
+   font-size: 36px;
+   display: block;
+   color: #75BB21;
+   white-space: pre-line;
+   padding-top: 22px;
+
+}
+.offre h2{
+   font-family: 'MarkBold';
+   font-size: 36px;
+   display: block;        
+   color: #75BB21;
+   white-space: pre-line;
+   padding-top: 127px;
+}
+.formation  h2 span,
+.offre h2 span{
+   font-size: 64px;
+   color: #004366;     
+   display: block;         
+   text-indent: 0;   
+   padding: 20px 0 45px 0;        
+}
+.offre p
+{
+   font-family: 'MarkPro';
+   font-size: 16px;
+   color: #3B3B3B;
+}
+.formation  p{
+   font-family:  'MarkMedium';
+   font-size: 16px;
+   color: #3B3B3B;
+}
+.formation .row{
+   padding-top: 50px;
+   padding-bottom: 50px;
+   align-items: center;
+}
+@media (max-width:1379px){
+   .offre .text{
+      padding-left: 20px;
+   }
+   .formation h2 span, .offre h2 span {
+      font-size: 60px;
+   }
+   .formation h2{
+      padding-top: 0;
+   }
+}
+@media (max-width:1191px){
+   .formation h2 span, 
+   .offre h2 span {
+      font-size: 50px;
+   }
+   .formation h2 span, 
+   .offre h2 span{
+      padding: 20px 0 17px 0;
+   }
+  .formations-personnalisee ul li span, 
+  .formations-technique ul li span {
+      padding: 0 0 0 39px;
+      font-size: 93px;
+   }
+   .formations-personnalisee ul li img, 
+   .formations-technique ul li img{
+      padding: 0 7px 0 0;
+      top: 31px;
+   }
+}
+@media (max-width:991px){
+   .offre .row{
+      display: flex;
+      flex-direction: column-reverse; 
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+   }
+   .offre img{
+      display: block;
+      margin: auto;
+   }
+   .offre p {
+      padding-bottom: 39px;
+    }
+   .formation {
+      padding: 50px 0;
+   }
+   .formation p{
+      padding-bottom: 39px;
+   }
+   .formation img{
+      display: block;
+      margin: auto;
+   }
+   .formation-standards img{
+      display: block;
+      margin: auto;
+   }
+   .speed_service .speed-logo img{
+      padding-bottom: 40px;
+      display: block;
+      margin: auto;
+   }
+    .foxy_service .foxy-logo img{
+      padding-bottom: 40px;
+      display: block;
+      margin: auto;
+   }
+   .formations-personnalisee ul li{
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+   }
+   .formations-personnalisee ul li img, 
+   .formations-technique ul li img {
+      padding: 0 0px 56px 0;
+   }
+   .formations-personnalisee ul li span, 
+   .formations-technique ul li span{
+      font-size: 37px;
+      padding: 0;
+   }
+   .foxy_service .list li {
+    padding: 0 0 54px 0;
+   }
+   }
+/* formations */
+.formation-standards{
+   background-color: #F3F3F3;
+}
+.formation-standards img{
+   position: relative;
+   top: -34px;
+}
+.formation-standards  h2{
+   font-family: 'MarkBold';
+   font-size: 36px;
+   line-height: 60px;    
+   text-indent: 0;   
+   padding: 20px 0 45px 0;      
+   color: #75BB21;  
+}
+.formation-standards  h2 span{
+   font-size: 48px;
+   color: #004366;
+   display: block;        
+   text-indent: 0;   
+}
+.formation-standards p{
+   font-family:  'MarkMedium';
+   font-size: 16px;
+   color: #3B3B3B;
+}
+.formation-standards .text{
+   padding-left: 47px;
+}
+.speed_service{
+   padding: 70px 0 0 0 ;
+   background-color: #F3F3F3;
+}
+.foxy_service{
+   background-color: #F3F3F3 ;
+   padding-bottom: 90px ;
+}
+.speed_service ul,
+.foxy_service ul{
+   list-style: none;
+   padding: 0;
+   margin: 0;
+}
+.speed_service ul li,
+.foxy_service ul li {
+   font-family: 'MarkBold';
+   font-size: 18px;
+   color: #1D1D1B;
+   line-height: 27px;
+   display: block;         
+   text-indent: 0;   
+   padding: 0 0 30px  0;     
+}
+.speed_service ul li  span,
+.foxy_service ul li  span {
+   font-family: 'MarkPro';
+   font-size: 16px;
+   display: block;        
+   text-indent: 0;   
+   padding: 20px 0 0 53px; 
+}
+.speed_service .list li span
+{
+   padding: 20px 0 45px 53px; 
+}
+.foxy_service ul li{
+   padding: 0 0 54px 0 ;
+}
+.foxy_service .list li {
+   padding: 0 0 79px 0;
+}
+.speed_service ul li img,
+.foxy_service ul li img{
+   padding-right: 10px;
+}
+/* formatio-type */
+
+.formations-personnalisee{
+   padding: 117px  0 0 0;
+}
+.formations-technique{
+   padding-bottom: 155px;
+}
+.formations-personnalisee ul li,
+.formations-technique ul li{
+   list-style: none;
+   font-family: 'MarkBold';
+   font-size: 36px;
+   color: #75BB21;
+   line-height: 48px;
+   display: block;         
+   text-indent: 0;   
+   padding: 20px 0 30px  0;   
+}
+.formations-personnalisee ul li span,
+.formations-technique ul li span{
+   font-size: 48px;
+   color: #004366;
+   display: block;        
+   text-indent: 0;   
+   padding: 0 0 0 108px;
+}
+.formations-personnalisee p,
+.formations-technique p{
+   font-family: 'MarkMedium';
+   font-size: 16px;
+   color: #3B3B3B;
+   padding: 0 0 22px 0;
+   line-height: 32px;
+}
+.formations-technique p{
+   padding: 43px  0 0 0;
+}
+.formations-personnalisee ul li img,
+.formations-technique ul li img{
+   padding: 0 21px 0 0;
+   position: relative;
+   top: 40px;
+}
+
+
+/* --------------------------------------------------BKSM Service Audit & Conseil----------------------------------------------------- */
+
+/* switcher_home section BKSM Service Audit & Conseil */
+.service_home{
+   height: 100vh;
+   background: url('../images/service-image.png') no-repeat center center;
+   background-size: cover;
+   background-position: center;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+   color: white;
+   padding-top: 80px;
+   height: 700px;
+}
+
+.service_titre_home {
+   max-width: 800px;
+   padding: 0 20px;
+}
+
+.service_shome  h1 {
+   font-family: 'MarkBold';
+   font-size: 64px;
+   color: #FFFFFF;
+}
+
+.service_home p {
+   font-size: 1.2rem;
+   margin-bottom: 30px;
+}
+
+/* organisation */
+.organisation{
+   padding: 100px 0 ;
+}
+.organisation h2{
+   font-family: 'MarkBold';
+   font-size: 60px;
+   line-height: 60px;
+   text-align: center;
+   color: #5BB540;
+}
+.organisation p{
+   font-family: 'MarkPro';
+   font-size: 30px;
+   line-height: 48px;
+   text-align: center;
+   color: #000000;
+   padding: 20px 0 0 0;
+   display: block;         
+   text-indent: 0;  
+}
+.organisation p span{
+   display: block;        
+   text-indent: 0; 
+}
+.organisation .img-right{
+   display: flex;
+   justify-content: flex-end;
+}
+/* consultants */
+.consultants{
+   padding: 0 0 80px 0;
+}
+.consultants .consultants-text{
+  position: relative;
+   top: 160px;
+   padding-left: 64px;
+}
+.consultants .consultants-text h2{
+   font-family: 'MarkBold';
+   font-size: 36px;
+   color: #75BB21;
+   display: block;         
+   text-indent: 0;
+}
+.consultants .consultants-text h2 span{
+   font-size: 64px;
+   color: #004366;
+   display: block;        
+   text-indent: 0; 
+   padding: 23px 0;
+}
+.consultants .consultants-text p{
+   font-family: 'MarkPro';
+   font-size: 24px;
+   line-height: 46px;
+   color: #3B3B3B;
+}
+/* Concevoir */
+.concevoir{
+   padding: 85px 0;
+   background-color: #F3F3F3;
+}
+.concevoir .concevoir-text{
+   position: relative;
+   top: 60px;
+}
+.concevoir h2{
+   font-family: 'MarkBold';
+   font-size: 36px;
+   line-height: 60px;
+   color: #75BB21;
+   display: block;         
+   text-indent: 0;
+}
+.concevoir h2 span{
+   font-size: 48px;
+   color: #004366;
+   display: block;         
+   text-indent: 0;
+   padding-bottom: 30px;
+}
+.concevoir p{
+   font-family: 'MarkMedium';
+   font-size: 16px;
+   color: #3B3B3B;
+}
+/* Transférer */
+.transferer{
+   padding: 85px 0;
+}
+.transferer-text{
+   position: relative;
+   top: 60px;
+   padding-left: 64px;
+}
+.transferer .transferer-text h2{
+   font-family: 'MarkBold';
+   font-size: 36px;
+   line-height: 60px;
+   color: #75BB21;
+   display: block;         
+   text-indent: 0;
+}
+.transferer .transferer-text h2 span{
+   font-size: 48px;
+   color: #004366;
+   display: block;         
+   text-indent: 0;
+   padding-bottom: 30px;
+}
+.transferer .transferer-text p{
+   font-family: 'MarkMedium';
+   font-size: 16px;
+   color: #3B3B3B;
+}
+/* Pourquoi utiliser */
+.utiliser{
+   padding: 80px 0;
+   background-color: #004366;
+}
+.utiliser .row{
+   padding-top: 50px;
+}
+.utiliser h2{
+   font-family: 'MarkBold';
+   font-size: 36px;
+   color: #75BB21;
+   line-height: 60px;
+   letter-spacing: -2%;
+   text-align: center;
+   display: block;
+   text-indent: 0;
+}
+.utiliser h2 span{
+   font-size: 48px;
+   color: #FFFFFF;
+   display: block;
+   text-indent: 0;
+   padding-bottom: 40px;
+}
+.utiliser h3{
+   font-family: 'MarkBold';
+   font-size: 36px;
+   line-height: 48px;
+   color: #75BB21;
+}
+.utiliser h3 span{
+   color: #FFFFFF;
+   display: block;
+   text-indent: 0;
+}
+.utiliser p{
+   font-family: 'MarkMedium';
+   font-size: 16px;
+   color: #FFFFFF;
+   padding-top: 10px;
+   line-height: 28px;
+}
+.utiliser p span{
+   font-family: 'MarkBold';
+   font-size: 18px;
+   display: block;
+   text-indent: 0;
+}
+
+/* accompagner */
+.accompagner{
+   padding: 80px 0;
+   background-color: #F3F3F3;
+}
+.accompagner h3{
+   font-family: 'MarkBold';
+   font-size: 36px;
+   line-height: 60px;
+   color: #75BB21;
+}
+.accompagner h3 span{
+   font-size: 48px;
+   color: #004366;
+   display: block;
+   text-indent: 0;
+   padding-bottom: 20px;
+}
+.accompagner p{
+   font-family: 'MarkMedium';
+   font-size: 16px;
+   color: #3B3B3B;
+}
+.accompagner .accompagner-text{
+   position: relative;
+   top: 60px;
+}
+
+/* Construire */
+.construire{
+   padding: 80px 0;
+}
+.construire .construire-text h2{
+   font-family: 'MarkBold';
+   font-size: 36px;
+   line-height: 60px;
+   color: #75BB21;
+}
+.construire .construire-text h2 span{
+   font-size: 48px;
+   color: #004366;
+   display: block;
+   text-indent: 0;
+   padding-bottom: 30px;
+}
+.construire .construire-text p{
+   font-family: 'MarkMedium';
+   font-size:16px;
+   color: #3B3B3B;
+}
+.construire .construire-text{
+   position: relative;
+   top: 60px;
+   padding-left: 60px;
+}
+
+/* service_audit_consial Responsive */
+@media (max-width:1399px){
+   .consultants .consultants-text{
+      top:60px;
+   }
+   .consultants .consultants-text h2 span {
+      font-size: 56px;
+   }
+   .consultants .consultants-text p {
+      font-size: 20px;
+   }
+   .concevoir-text{
+      top: 45px;
+   }
+}
+
+@media (max-width:1199px){
+   .organisation p{
+      font-size: 26px;
+   }
+   .organisation h2{
+      font-size: 54px;
+   }
+   .organisation .image-left img,
+   .organisation .img-right img{
+      width: 84px;
+   }
+   .concevoir .concevoir-text{
+      top:0px
+   }
+   .concevoir h2 span {
+      padding-bottom: 20px;
+   }
+   .transferer .transferer-text h2 span {
+      font-size: 41px;
+      padding-bottom: 20px;
+   }
+   .transferer .transferer-text{
+      top: 0;
+   }
+   .accompagner .accompagner-text{
+      top: 20px;
+   }
+   .construire .construire-text h2 span {
+      font-size: 46px;
+      padding-bottom: 20px;
+   }
+   .construire .construire-text{
+      top: 8px;
+   }
+}
+
+@media (max-width:991px){
+   .organisation {
+    padding: 28px 0;
+   }
+   .organisation h2 {
+      font-size: 48px;
+   }
+   .organisation .image-left img, 
+   .organisation .img-right img {
+      width: 60px;
+   }
+   .organisation p {
+      font-size: 22px;
+   }
+   .consultants .row {
+      display: flex;
+      flex-direction: column-reverse; 
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+   }
+   .consultants .consultants-text{
+      padding-left: 0 ;
+   }
+   .consultants .consultants-text p {
+      padding-bottom: 70px;
+   }
+   .consultants img{
+      width: 436px;
+      display: block;
+      margin: auto;
+   }
+   .concevoir img{
+      display: block;
+      margin: auto;
+      padding-top: 42px;
+   }
+   .transferer .transferer-text{
+      padding-left: 0;
+   }
+   .transferer .row {
+      display: flex;
+      flex-direction: column-reverse; 
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+   }
+   .transferer img{
+      display: block;
+      margin: auto;
+      padding-top: 17px;
+   }
+   .accompagner img{
+      display: block;
+      margin: auto;
+      padding-top: 51px;
+   }
+   .construire .row{
+      display: flex;
+      flex-direction: column-reverse; 
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+   }
+   .construire .construire-text {
+      padding-left: 0;
+   }
+   .construire img{
+      display: block;
+      margin: auto;
+      padding-top: 30px;
+   }
+   .utiliser h3 {
+      padding-top: 43px;
+   }
+}
+@media (max-width:767px){
+   .consultants .consultants-text h2 span {
+      font-size: 50px;
+   }
+   .utiliser h2 span{
+      font-size: 39px;
+   }
+}
+/* ---------------------------------------BKSM Service Intégrateur progiciel------------------------------------------------  */
+/* question block style */
+.question {
+   padding: 0 0 90px 0;
+}
+.question .question-text{
+   padding: 118px 0 0 51px;
+}
+.question .question-text h2{
+   font-family: 'MarkBold';
+   font-size: 48px;
+   line-height: 94px;
+   color: #004366;
+}
+.question .question-text h2 span{
+   font-size: 96px;
+   color: #5BB540;
+   display: block;
+   text-indent: 0;
+   padding-bottom: 43px;
+}
+.question .question-text p{
+   font-family: 'MarkPro';
+   font-size: 36px;
+   line-height: 48px;
+}
+.question .question-text p span{
+   font-family: 'MarkBold';
+}
+/* experience block style */
+.experience{
+   padding: 100px 0;
+   background-color: #004366;
+}
+.experience .n-ans p{
+   font-family: 'MarkBold';
+   font-size: 48px;
+   line-height: 60px;
+   color: #75BB21;
+}
+.experience .n-ans p span{
+   font-size: 202px;
+   display: block;
+   text-indent: 0;
+   color: #FFFFFF;
+   line-height: 74px;
+   padding-top: 60px;
+}
+.experience .ans p {
+   font-family: 'MarkBold';
+   font-size: 114px;
+   line-height: 44px;
+   color: #FFFFFF;
+   position: relative;
+   top: 119px;
+   right: 82px;
+}
+.experience .ans p span{
+   font-size: 40px;
+   color: #75BB21;
+   display: block;
+   text-indent: 0;
+   padding-top: 30px;
+  
+}
+.experience .experience-text p{
+   font-family: 'MarkPro';
+   font-size: 18px;
+   color: #FFFFFF;
+   padding-top: 21px;
+   line-height: 36px;
+}
+.experience .experience-text p span{
+   font-family: 'MarkBold';
+}
+/* service-support block style */
+.service_support{
+   padding: 100px 0;
+}
+.service_support h2{
+   font-family: 'MarkBold';
+   font-size: 32px;
+   line-height: 60px;
+   color: #75BB21;
+}
+.service_support h2 span{
+   font-size: 60px;
+   color: #004366;
+   line-height: 70px;
+   display: block;
+   text-indent: 0;
+}
+.service_support p{
+   font-family: 'MarkPro';
+   font-size: 24px;
+   line-height: 48px;
+   padding: 20px 0;
+
+}
+.service_support p span{
+   font-family: 'MarkBold';
+}
+.service_support a{
+   font-family: 'MarkBold';
+   font-size: 18px;
+   text-decoration: none;
+   color: #FFFFFF;
+   background-color: #75BB21;
+   padding: 20px 52px;
+}
+
+@media (max-width:1399px){
+   .question .question-text {
+    padding: 143px 0 0 51px;
+   }
+   .question .question-text h2 span {
+      font-size: 90px;
+      padding-bottom: 8px;
+   }
+   .experience .ans p span {
+    font-size: 34px;
+   }
+   .experience .ans p {
+      right: 53px;
+   }
+   .question .question-text h2 {
+      font-size: 43px;
+   }
+   .question .question-text h2 span {
+      font-size: 70px;
+      padding-bottom: 0px;
+   }
+   .question .question-text p{
+      font-size: 27px;
+   }
+   .experience .experience-text p{
+      font-size: 17px;
+   }
+   .experience .ans p {
+      top: 231px;
+      font-size: 114px;
+   }
+   .experience .n-ans p span {
+      font-size: 178px;
+   }
+   .experience .ans p {
+      right: 79px;
+   }
+   .experience .ans p {
+      top: 120px;
+   }
+}
+@media (max-width:1199px){
+   .question .question-text {
+      padding: 62px 0 0 51px;
+   }
+   .experience .experience-text p {
+      font-size: 14px;
+   }
+   .experience .ans p {
+      top: 81px;
+      font-size: 81px;
+      right: 79px;
+   }
+   .experience .n-ans p span {
+      font-size: 141px;
+      padding-top: 18px;
+   }
+   .experience .n-ans p {
+      font-size: 33px;
+   }
+   .experience .ans p span {
+      font-size: 23px;
+      padding-top: 3px;
+   }
+   .service_support h2 span {
+      font-size: 44px;
+   }
+   .service_support p{
+      font-size: 18px;
+      padding: 0 0 20px 0;
+   }
+}
+@media (max-width:991px){
+   .question .question-text {
+       padding: 27px 0 0 0px;
+   }
+   .question img{
+      display: block;
+      margin: auto;
+   }
+   .service_support img{
+      display: block;
+      margin: auto;
+   }
+   .experience {
+      padding: 71px 0 0 0;
+   }
+   .experience .experience-text p {
+      font-size: 18px;
+      position: relative;
+      top: -56px;
+      padding-top: 0;
+   }
+   .experience .n-ans p {
+      font-size: 48px;
+   }
+   .experience .n-ans p span {
+      font-size: 202px;
+      padding-top: 50px;
+   }
+   .experience .ans p {
+      top: -86px;
+      font-size: 114px;
+      right: 0px;
+      text-align: center;
+   }
+   .experience .ans p span {
+      font-size: 40px;
+      padding-top: 19px;
+      padding-bottom: 0px;
+   }
+}
+@media (max-width:767px){
+   .experience .ans p{
+      right: -71px;
+   }
+   .experience .experience-text p {
+      font-size: 16px;
+   }
+   .service_support p {
+      font-size: 16px;
+   }
+   .service_support h2 span {
+      font-size: 33px;
+   }
+}
+@media (max-width:655px){
+   .experience .n-ans p {
+      font-size: 37px;
+   }
+   .experience .n-ans p span {
+      font-size: 150px;
+      padding-top: 29px;
+   }
+   .experience .ans p {
+      top: -91px;
+      font-size: 92px;
+      right: 3px;
+      text-align: center;
+   }
+   .experience .ans p span {
+      font-size: 28px;
+      padding-top: 6px;
+      padding-bottom: 0px;
+   }
+}
+
+/* ----------------------BKSM Service Accompagnement SI--------------------------------- */
+.disposition{
+   padding: 100px 0;
+}
+.disposition .disposition-text h2{
+   font-family: 'MarkBold';
+   font-size: 36px;
+   line-height: 100%;
+   color: #75BB21;
+   padding-top: 50px;
+}
+.disposition .disposition-text h2 span{
+   font-size: 48px;
+   color: #000000;
+   display: block;
+   text-indent: 0;
+   line-height: 1.4;
+   padding: 35px 0;
+
+}
+.disposition .disposition-text ul{
+   list-style: none;
+}
+.disposition .disposition-text ul li {
+   display: flex;            
+   align-items: flex-start;   
+   gap: 15px;                 
+   font-family: 'MarkPro';
+   font-size: 16px;
+   color: #3B3B3B;
+   line-height: 2.6;          
+   margin-bottom: 25px;  
+}
+.disposition .disposition-text ul li img{
+   flex-shrink: 0;            
+   width: 24px;               
+   height: auto;
+   margin-top: 3px;  
+}
+@media (max-width:1399px){
+   .disposition .disposition-text ul li{
+      margin-bottom: 20px;
+      font-size: 15px;
+   }
+   .disposition .disposition-text h2 span{
+      padding: 7px 0;
+   }
+   .disposition .disposition-text h2{
+      padding-top: 22px;
+   }
+   .disposition img{
+      width: 511px;
+   }
+}
+@media (max-width:1199px){
+   .disposition .disposition-text h2 {
+      padding-top: 8px;
+   }
+   .disposition .disposition-text h2 span {
+      font-size: 41px;
+   }
+.disposition .disposition-text ul li{
+   line-height: 2;
+   }
+   .disposition  img  {
+      width: 423px;
+   }
+}
+@media (max-width:991px){
+   .disposition img{
+      display: block;
+      margin: auto;
+      width: 76%
+   }
+   .disposition .disposition-text h2 span {
+      padding: 26px 0;
+   }
+   .disposition .disposition-text ul li {
+      margin-bottom: 32px;
+      font-size: 16px;
+   }
+   .disposition .disposition-text h2 {
+      padding-top: 69px;
+    }
+}
+/* ouverture */
+.ouverture{
+   padding: 50px 0;
+   background-color: #F3F3F3;
+}
+.ouverture h2{
+   font-family: 'MarkBold';
+   font-size: 32px;
+   line-height: 60px;
+   color: #75BB21;
+   text-align: center;
+}
+.ouverture h2 span{
+   font-size: 36px;
+   line-height: 70px;
+   color: #004366;
+   display: block;
+   text-indent: 0;
+}
+@media (max-width:1399px){
+   .ouverture h2 span {
+      font-size: 33px;
+   }
+}
+@media (max-width:1199px){
+   .ouverture h2 span {
+      font-size: 27px;
+   }
+}
+@media (max-width:991px){
+   .ouverture {
+      padding: 40px 0;
+   }
+   .ouverture h2{
+      font-size: 29px;
+      line-height: 35px;
+   }
+   .ouverture h2 span {
+      font-size: 20px;
+   }
+}
+/* Matériel logistique */
+.materiel_logistique{
+   padding: 80px 0;
+   background-color: #004366;
+}
+.materiel_logistique h2{
+   font-family: 'MarkBold';
+   font-size: 48px;
+   line-height: 60px;
+   color: #FFFFFF;
+   padding-bottom: 20px;
+}
+.materiel_logistique h3{
+   font-family: 'MarkBold';
+   font-size: 30px;
+   color: #FFFFFF;
+}
+.materiel_logistique h3 span{
+   font-size: 40px;
+   line-height: 54px;
+   color: #75BB21;
+   display: block;
+   text-indent: 0;
+   padding-bottom: 12px;
+}
+.materiel_logistique p {
+   font-family: 'MarkBold';
+   font-size: 18px;
+   color: #FFFFFF;
+}
+.materiel_logistique p span{
+   font-family: 'MarkPro';
+   display: block;
+   text-indent: 0;
+   padding-top: 37px;
+   line-height: 45px;
+}
+@media (max-width:1399px){
+   .materiel_logistique p {
+      font-size: 14px;
+   }
+   .materiel_logistique h3 span {
+    font-size: 38px;
+   }
+   .materiel_logistique h3 {
+      font-size: 26px;
+   }
+   .materiel_logistique img{
+      width: 515px;
+   }
+}
+@media (max-width:1199px){
+   .materiel_logistique h2 {
+      padding-bottom: 0px;
+   }
+   .materiel_logistique h3 {
+      font-size: 22px;
+   }
+   .materiel_logistique h3 span {
+      font-size: 20px;
+      line-height: 44px;
+      padding-bottom: 0;
+
+   }
+   .materiel_logistique img {
+      width: 403px;
+   }
+   .materiel_logistique p {
+      font-size: 13px;
+      padding-top: 0;
+      line-height: 33px;
+   }
+   .materiel_logistique p span{
+      padding-top: 0px;
+      line-height: 41px;
+   }
+}
+@media (max-width:991px){
+   .materiel_logistique img {
+      width: 76%;
+      display: block;
+      margin: auto;
+   }
+   .materiel_logistique h2 {
+      padding: 43px 0 26px 0;
+      font-size: 49px;
+   }
+   .materiel_logistique h3 {
+      font-size: 32px;
+   }
+   .materiel_logistique h3 span {
+      font-size: 26px;
+      line-height: 49px;
+      padding-bottom: 7px;
+   }
+   .materiel_logistique p span {
+      padding-top: 39px;
+      line-height: 53px;
+   }
+   .materiel_logistique p {
+      font-size: 16px;
+   }
+}
+/* imprimante */
+.imprimante{
+   padding: 100px 0;
+}
+.imprimante .imprimante-1 h2{
+   font-family: 'MarkBold';
+   font-size: 36px;
+   line-height: 60px;
+   color: #75BB21;
+}
+.imprimante .imprimante-1 h2 span{
+   font-size: 48px;
+   color: #004366;
+   display: block;
+   text-indent: 0;
+}
+.imprimante .imprimante-1 p {
+   font-family: 'MarkMedium';
+   font-size: 16px;
+   color: #3B3B3B;
+   line-height: 60px;
+}
+.imprimante .imprimante-2 p {
+   font-family: 'MarkMedium';
+   font-size: 16px;
+   padding-top: 20px;
+   padding-top: 66px;
+   line-height: 2.6;
+}
+.imprimante .imprimante-2 p span{
+   font-family: 'MarkBold';
+}
+@media (max-width:1399px){
+   .imprimante .imprimante-1{
+      padding-top: 72px;
+   }
+   .imprimante .imprimante-1 h2 span {
+      font-size: 39px;
+   }
+   .imprimante .imprimante-2 p {
+      font-size: 14px;
+   }
+}
+@media (max-width:1199px){
+   .imprimante img{
+      width: 413px;
+   }
+   .imprimante .imprimante-1 h2 {
+      font-size: 34px;
+   }
+   .imprimante .imprimante-1 h2 span {
+      font-size: 32px;
+   }
+   .imprimante .imprimante-2 p {
+      font-size: 12px;
+   }
+   .imprimante .imprimante-1 {
+      padding-top: 27px;
+   }
+}
+@media (max-width:991px){
+   .imprimante img {
+      width: 76%;
+      display: block;
+      margin: auto;
+   }
+   .imprimante .row{
+      display: flex;
+      flex-direction: column-reverse;
+   }
+   .imprimante .imprimante-1 h2 {
+      font-size: 36px;
+   }
+   .imprimante .imprimante-1 p{
+      font-size: 21px;
+      padding-bottom: 45px;
+   }
+   .imprimante .imprimante-1 h2 span {
+      font-size: 36px;
+   }
+   .imprimante .imprimante-2 p {
+      font-size: 15px;
+   }
+}
+/* robots */
+.robots h2{
+   font-family: 'MarkBold';
+   font-size: 36px;
+   line-height: 60px;
+   color: #75BB21;
+   padding-top: 20px;
+}
+.robots h2 span{
+   font-size:48px;
+   color:#004366;
+   display: block;
+   text-indent: 0;
+}
+.robots p{
+   font-family: 'MarkMedium';
+   font-size: 16px;
+   color: #3B3B3B;
+   padding-top: 10px;
+}
+@media (max-width:1399px){
+   .robots h2 span {
+    font-size: 42px;
+   }
+}
+@media (max-width:1199px){
+   .robots h2{
+      font-size: 26px;
+      padding-top: 0px;
+   }
+   .robots h2 span {
+      font-size: 33px;
+   }
+   .robots p {
+      font-size: 14px;
+      padding-top: 10px;
+   }
+   .type-robots p {
+      font-size: 12px;
+      padding-top: 55px;
+   }
+ 
+}
+@media (max-width:991px){
+   .robots p {
+      font-size: 16px;
+      padding: 18px 0 30px 0;
+   }
+   .robots h2 {
+      font-size: 36px;
+      padding-top: 0px;
+   }
+   .robots h2 span {
+      font-size: 42px;
+   }
+   .robots img{
+      display: block;
+      margin: auto;
+   }
+}
+@media (max-width:767px){
+   .robots h2 {
+      font-size: 33px;
+   }
+   .robots h2 span {
+      font-size: 33px;
+   }
+   .robots p {
+      font-size: 15px;
+   }
+}
+/* type-robots */
+.type-robots p{
+   font-family: 'MarkMedium';
+   font-size: 16px;
+   color: #3B3B3B;
+   padding-top: 83px;
+   line-height: 2.6;
+}
+.type-robots ul {
+   list-style: none;
+   padding-top: 20px;
+   padding: 70px 0 70px 0;;
+}
+.type-robots ul li{
+   display: flex;            
+   align-items: flex-start;   
+   gap: 35px;  
+   padding-top: 50px;
+}
+.type-robots ul .precision-robot {
+   padding-top: 20px;
+}
+.type-robots ul li h3{
+   font-family: 'MarkBold';
+   font-size: 32px;
+   line-height: 27px;
+   padding-top: 42px;
+}
+.type-robots ul li h3 span{
+   font-family: 'MarkPro';
+   font-size: 16px;
+   display: block;
+   text-indent: 0;
+   line-height: 1.9;
+   padding-top: 38px;
+}
+@media (max-width:1199px){
+   .type-robots ul{
+      padding: 50px 0 70px 0;
+   }
+   .type-robots ul .precision-robot {
+      padding-top: 0px;
+   }
+   .type-robots ul li h3 {
+      font-size: 26px;
+   }
+}
+@media (max-width:991px){
+   .type-robots ul {
+      padding: 0px 0 0 0;
+   }
+   .type-robots ul .precision-robot {
+      padding-top: 50px;
+   }
+}
+
+
+
+/* ---------------------------------------------------------BKSM À propos Spécialiste du WMS----------------------------------------------------------------------------------- */
+/* À propos header */
+.a_propos_switcher_home {
+   height: 100vh;
+   background: url('../images/À propos header.png') no-repeat center center;
+   background-size: cover;
+   background-position: center;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+   color: white;
+   padding-top: 80px;
+   height: 700px;
+}
+
+.a_propos_switcher_home h1 {
+   font-family: 'MarkBold';
+   font-size: 64px;
+   color: #FFFFFF;
+}
+
+/* sous-menu */
+.sous-menu nav .propos ul {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   margin: auto;
+   list-style: none;
+   flex-direction: row;
+   padding-bottom: 30px;
+   border-bottom: 2px solid #C7DCF5;
+   width: 79%;
+}
+/* BKSM */
+.bksm{
+   padding: 80px 0;
+}
+.bksm h2{
+   font-family: 'MarkBold';
+   font-size: 60px;
+   line-height: 30px;
+   text-align: center;
+   color: #5BB540;
+}
+.bksm h2 span{
+   font-family: 'MarkMedium';
+   font-size: 27px;
+   line-height: 59px;
+   color: #004366;
+   display: block;
+   text-indent: 0;
+   padding: 43px 0 58px 0;
+}
+.bksm p{
+   font-family: 'MarkPro';
+   font-size: 30px;
+   line-height: 48px;
+   text-align: center;
+   color: #000000;
+   padding: 20px 0 0 0;
+   display: block;
+   text-indent: 0;
+}
+.bksm .img-right {
+   display: flex;
+   justify-content: flex-end;
+}
+@media (max-width:767px){
+   .bksm h2 span {
+      font-size: 17px;
+   }
+   .bksm p{
+      font-size: 21px;
+   }
+}
+/* proposition */
+.proposition{
+   padding: 80px 0;
+   background-color: #004366;
+}
+.proposition h2{
+   font-family: 'MarkBold';
+   font-size: 24px;
+   line-height: 2.6;
+   color: #FFFFFF;
+   padding-top: 67px;
+}
+.proposition h2 span{
+   font-family: 'MarkPro';
+   font-size: 18px;
+   display: block;
+   text-indent: 0;
+}
+@media (max-width:1199px){
+   .proposition img{
+      width: 188px;
+   }
+   .proposition h2{
+      font-size: 19px;
+      padding-top: 29px;
+   }
+   .proposition h2 span{
+      font-size: 16px;
+   }
+}
+@media (max-width:991px){
+   .proposition img {
+      display: block;
+      margin: auto;
+   }
+}
+@media (max-width:767px){
+   .proposition h2 {
+      font-size: 14px;
+      padding-top: 39px;
+   }
+}
+/* L'entrepôt géré et optimisé */
+.entrepot{
+   padding: 80px 0;
+}
+.entrepot .entreport-text{
+   padding-top: 56px;
+}
+.entrepot h2{
+   font-family: 'MarkBold';
+   font-size: 48px;
+   line-height: 60px;
+   color: #004366;
+}
+.entrepot p{
+   font-family: 'MarkMedium';
+   font-size: 16px;
+   color: #3B3B3B;
+   line-height: 2.6;
+   padding-top: 20px;
+}
+@media (max-width:1199px){
+   .entrepot .entreport-text {
+      padding-top: 0;
+   }
+   .entrepot h2 {
+      font-size: 40px;
+   }
+   .entrepot p {
+      padding-top: 14px;
+   }
+}
+@media (max-width:991px){
+   .entrepot p {
+      padding: 14px 0 30px 0;
+   }
+   .entrepot img{
+      display: block;
+      margin: auto;
+   }
+}
+@media (max-width:767px){
+   .entrepot h2 {
+      font-size: 37px;
+   }
+}
+/* Avantages de la gestion de stock */
+.avantages_de_la_gestion {
+   padding: 79px 0 28px 0;
+   background-color:#F3F3F3;
+}
+.avantages_de_la_gestion h2{
+   font-family: 'MarkBold';
+   font-size: 25px;
+   line-height: 48px;
+   color: #75BB21;
+}
+.avantages_de_la_gestion h2 span{
+   font-size: 32px;
+   color: #004366;
+   display: block;
+   text-indent: 110px;
+}
+.avantages_de_la_gestion ul{
+   list-style: none;
+}
+.avantages_de_la_gestion ul li{
+   font-family: 'MarkBold';
+   font-size: 18px;
+   line-height: 27px;
+   display: flex;
+   align-items: flex-start;
+   gap: 15px; 
+   padding-bottom: 44px;
+}
+@media (max-width:1199px){
+   .avantages_de_la_gestion ul li{
+      font-size: 16px;
+   }
+   .avantages_de_la_gestion h2{
+      font-size: 23px;
+   }
+   .avantages_de_la_gestion h2 span {
+      font-size: 29px;
+   }
+}
+@media (max-width:991px){
+   .avantages_de_la_gestion h2 {
+      font-size: 23px;
+      padding-bottom: 44px;
+   }
+}
+/* gestion-entrepot */
+.gestion-entrepot{
+   padding: 80px 0;
+}
+.gestion-entrepot .gestion-entreport-text{
+   padding-top: 60px;
+}
+.gestion-entrepot h2{
+   font-family: 'MarkBold';
+   font-size: 48px;
+   line-height: 60px;
+   color: #004366;
+}
+.gestion-entrepot p{
+   font-family: 'MarkMedium';
+   font-size: 16px;
+   color: #3B3B3B;
+   line-height: 2.6;
+   padding-top: 20px;
+}
+@media(max-width:1399px){
+   .gestion-entrepot .gestion-entreport-text {
+      padding-top: 0;
+   }
+   .gestion-entrepot h2{
+      font-size: 43px;
+   }
+}
+@media (max-width:1199px){
+   .gestion-entrepot p{
+      padding-top: 0;
+   }
+   .gestion-entrepot h2 {
+      font-size: 36px;
+   }
+}
+@media (max-width:991px){
+   .gestion-entrepot p {
+      padding-bottom: 33px;
+   }
+   .gestion-entrepot img{
+      display: block;
+      margin: auto;
+   }
+}
+@media (max-width:767px){
+   .gestion-entrepot h2 {
+      font-size: 33px;
+   }
+}
+/* Quelques exemples */
+.quelques-exemples {
+   padding: 79px 0 28px 0;
+   background-color:#F3F3F3;
+}
+.quelques-exemples  h2{
+   font-family: 'MarkBold';
+   font-size: 25px;
+   line-height: 48px;
+   color: #75BB21;
+}
+.quelques-exemples  h2 span{
+   font-size: 32px;
+   color: #004366;
+   display: block;
+   text-indent: 0;
+}
+.quelques-exemples  ul{
+   list-style: none;
+}
+.quelques-exemples  ul li{
+   font-family: 'MarkBold';
+   font-size: 18px;
+   line-height: 30px;
+   display: flex;
+   align-items: flex-start;
+   gap: 15px; 
+   padding-bottom: 44px;
+}
+@media (max-width:1199px){
+   .quelques-exemples ul li{
+      font-size: 13px;
+   }
+}
+@media (max-width:991px){
+   .quelques-exemples h2{
+      padding-bottom: 55px;
+   }
+   .quelques-exemples ul li {
+      font-size: 14px;
+   }
+}
+@media (max-width:767px){
+   .quelques-exemples h2 span {
+      font-size: 30px;
+   }
+}
+/* prestataires */
+.prestataires{
+   padding: 80px 0 90px 0;
+}
+.prestataires h2{
+   font-family: 'MarkMedium';
+   font-size: 24px;
+   text-align: center;
+   line-height: 2.6;
+   color: #004366;
+}
+.prestataires h2 span{
+   font-size: 16px;
+   display: block;
+   text-indent: 0;
+}
+@media (max-width:1399px){
+   .prestataires h2{
+      font-size: 23px;
+   }
+}
+@media (max-width:1199px){
+   .prestataires h2 {
+      font-size: 19px;
+   }
+}
+@media (max-width:991px){
+   .prestataires h2 {
+      font-size: 14px;
+   }
+}
+@media (max-width:767px){
+   .prestataires h2 span {
+      font-size: 14px;
+   }
+   .quelques-exemples ul li {
+      font-size: 12px;
+   }
+}
+/*-------------------------------------- secteurs --------------------------------------------*/
+.secteurs{
+   padding: 60px 0 116px 0;
+}
+.secteurs .row{
+   padding-top: 45px;
+}
+.secteurs .card img {
+  object-fit: cover; 
+  border-radius: 12px;  
+}
+.secteurs .card-title {
+   font-family: 'MarkBold';
+  font-size: 22px;
+  line-height: 27px;
+  padding-top: 29px;
+  text-align: center;
+}
+/* ---------------------------------------BKSM À propos Nos métiers-------------------------------------------------------*/
+.activite-bksm{
+   padding: 70px 0;
+}
+.activite-bksm p{
+   font-family: 'MarkPro';
+   font-size: 30px;
+   line-height: 48px;
+   text-align: center;
+   padding-top: 49px;
+}
+.activite-bksm .img-right {
+   display: flex;
+   justify-content: flex-end;
+}
+/* Notre-methodologie */
+.notre-methodologie{
+   text-align: center;
+}
+.notre-methodologie h2{
+   font-family: 'MarkBold';
+   font-size: 48px;
+   line-height: 60px;
+   color: #004366;
+}
+.notre-methodologie p{
+   font-family: 'MarkPro';
+   font-size: 24px;
+   line-height: 60px;
+   padding-bottom: 50px;
+}
+.notre-methodologie img{
+   padding-bottom: 80px;
+}
+/* distribution */
+.distribution{
+   padding: 133px 0 0 0;
+   background-color: #004366;
+}
+.distribution h2{
+   font-family: 'MarkBold';
+   font-size: 40px;
+   line-height: 60px;
+   color: #75BB21;
+   padding-bottom: 38px;
+}
+.distribution ul{
+   list-style: none;
+}
+.distribution ul li{
+   font-family: 'MarkBold';
+   font-size: 24px;
+   line-height: 60px;
+   color: #FFFFFF;
+   display: flex;
+   align-items: flex-start;
+   gap: 29px; 
+   padding-bottom: 44px;
+}
+.distribution ul li img{
+   margin-top: 11px; 
+}
+@media(max-width:1199px){
+   .distribution {
+      padding: 64px 0 0 0;
+   }
+   .distribution img{
+      max-width: 75%;
+   }
+   .distribution h2{
+      font-size: 38px;
+   } 
+   .distribution ul li{
+      padding-bottom: 37px;
+      font-size: 20px;
+
+}
+}
+/* L'intégration  */
+.integration{
+   padding: 100px 0;
+}
+.integration h2{
+   font-family: 'MarkBold';
+   font-size: 40px;
+   line-height: 60px;
+   color: #75BB21;
+   padding-bottom: 38px;
+}
+.integration p {
+   font-family: 'MarkBold';
+   font-size: 24px;
+   color: #1D1D1B;
+}
+.integration p span{
+   font-family: 'MarkPro';
+   display: block;
+   text-indent: 0;
+   padding-top: 55px;
+}
+@media (max-width:1199px){
+   .integration {
+      padding: 63px 0;
+   }
+   .integration p span{
+      padding-top: 30px;
+   }
+   .integration img{
+      max-width: 90%;
+   }
+}
+/* La formation */
+.metiers-formation{
+   padding: 80px 0 80px 0;
+   background-color: #004366;
+}
+.metiers-formation h2{
+   font-family: 'MarkBold';
+   font-size: 40px;
+   line-height: 60px;
+   color: #75BB21;
+   padding-bottom: 38px;
+}
+.metiers-formation p{
+   font-family: 'MarkBold';
+   font-size: 24px;
+   line-height: 60px;
+   color: #FFFFFF;
+}
+.metiers-formation p span{
+   font-family: 'MarkPro';
+   display: block;
+   text-indent: 0;
+}
+@media(max-width:1199px){
+   .metiers-formation img{
+      max-width: 82%;
+   }
+   .metiers-formation h2 {
+      font-size: 36px;
+      line-height: 44px;
+      padding-bottom: 8px;
+   }
+}
+/* developpement */
+.developpement{
+   padding: 100px 0 70px 0;
+   background-color: #F3F3F3;
+}
+.developpement h2{
+   font-family: 'MarkBold';
+   font-size: 40px;
+   line-height: 60px;
+   color: #75BB21;
+   padding-bottom: 38px;
+}
+.developpement p{
+   font-family: 'MarkBold';
+   font-size: 24px;
+   color: #1D1D1B;
+}
+.developpement p span{
+   font-family: 'MarkPro';
+   display: block;
+   text-indent: 0;
+   padding-top: 38px;
+}
+@media (max-width:1399px){
+   .developpement h2 {
+      font-size: 38px;
+   }
+   .developpement p{
+      font-size: 22px;
+   }
+}
+@media (max-width:1199px){
+   .developpement h2 {
+      font-size: 32px;
+   }
+}
+@media (max-width:767px){
+   .developpement h2 {
+      font-size: 23px;
+      padding-bottom: 16px;
+   }
+}
+/* conseil */
+.conseil{
+   padding: 100px 0;
+}
+.conseil h2{
+   font-family: 'MarkBold';
+   font-size: 40px;
+   line-height: 60px;
+   color: #75BB21;
+   padding-bottom: 38px;
+}
+.conseil p{
+   font-family: 'MarkPro';
+   font-size: 24px;
+   color: #1D1D1B;
+}
+@media (max-width:991px){
+   .metiers-formation img,
+   .conseil img,
+   .developpement img,
+   .integration img,
+   .distribution img
+   {
+      display: block;
+      margin: auto;
+   
+   }
+   .metiers-formation h2,
+   .conseil h2,
+   .developpement h2,
+   .integration h2,
+   .distribution h2{
+      text-align: center;
+   }
+}
+/* -----------------------------------------------------------BKSM Références----------------------------------------------------------------- */
+.references{
+   padding: 100px 0 200px 0;
+}
+.references .card{
+   border: 1px solid #C7DCF5;
+   border-radius: 20px;
+   margin-top: 41px;
+   height: 89%;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+/* .references .card img{
+   max-width: 200px;
+} */
+ /*--------------------------------- BKSM Actualités----------------------------------- */
+.actualites_switcher_home {
+   height: 100vh;
+   background: url('../images/BKSM Actualités.png') no-repeat center center;
+   background-size: cover;
+   background-position: center;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+   color: white;
+   padding-top: 80px;
+   height: 700px;
+}
+
+.actualites_switcher_home h1 {
+   font-family: 'MarkBold';
+   font-size: 64px;
+   color: #FFFFFF;
+}
+/* actualites-cards*/
+.actualites-cards{
+   padding: 90px 0;
+}
+.actualites-cards .card{
+   padding-top: 60px;
+}
+.actualites-cards .card .card-body .card-title  {
+   font-family: 'MarkMedium';
+   font-size: 16px;
+   color: #004367;
+   text-decoration: none;
+}
+.actualites-cards .card .card-body .card-title span{
+   font-family: 'MarkMedium';
+   font-size: 13px;
+   color: #75BB21;
+   display: flex;
+   justify-content: flex-end;
+}
+.actualites-cards .card .card-body p{
+   font-family: 'MarkMedium';
+   font-size: 21px;
+   color: #000000;
+   line-height: 100%;
+}
+.actualites-cards .card .card-body a {
+   font-family: 'MarkMedium';
+   font-size: 18px;
+   color: #75BB21;
+   text-decoration: none;
+}
+.actualites-cards .card .card-body a span{
+   width: 30px;
+}
+/* -----------------------------------------------------------------------------BKSM Actualités article---------------------------------------------------------------- */
+.articale{
+   padding: 100px 0;
+}
+.articale img{
+   height: 370px;
+}
+.articale h3{
+   font-family: 'MarkMedium';
+   font-size: 16px;
+   color: #004367;
+}
+.articale h3 span{
+   font-size: 13px;
+   color: #75BB21;
+   display: flex;
+   justify-content: flex-end;  
+}
+.articale h2{
+   font-family:'MarkMedium' ;
+   font-size: 36px;
+   padding-top: 14px;
+}
+.articale p{
+   font-family: 'MarkMedium';
+   font-size: 16px;
+   line-height: 40px;
+   padding-top: 32px;
+}
+.actualites-cards h2{
+   font-family: 'MarkBold';
+   font-size: 48px;
+   line-height: 60px;
+   color: #75BB21;
+   text-align: center;
+}
+/* -----------------------------------------------------------------BKSM Carrières----------------------------------------------------------------------- */
+.carrieres_switcher_home {
+   height: 100vh;
+   background: url('../images/Carrieres.png') no-repeat center center;
+   background-size: cover;
+   background-position: center;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+   color: white;
+   padding-top: 80px;
+   height: 700px;
+}
+.carrieres_switcher_home h1 {
+   font-family: 'MarkBold';
+   font-size: 64px;
+   color: #FFFFFF;
+}
+/* candidature */
+.candidature{
+   padding: 80px 0;
+}
+.candidature p{
+   padding: 30px 0 50px 0;
+   font-family: 'MarkPro';
+   font-size: 24px;
+}
+.candidature h2{
+   font-family: 'MarkBold';
+   font-size: 48px;
+   line-height: 60px;
+}
+.candidature h2 span{
+   color: #75BB21;
+   display: block;
+   text-indent: 0;
+}
+.candidature a{
+   font-family: 'MarkPro';
+   font-size: 18px;
+   text-decoration: none;
+   background-color: #0077B5;
+   padding:28px 42px 26px 28px !important;
+   color: #FFFFFF;
+}
+.candidature a img{
+   padding: 0 23px 0px 0;
+}
+.candidature .recrutement{
+   background-color: #004366;
+   padding: 46px 25px 62px 25px;
+   margin-top: 78px;
+}
+.candidature .recrutement h2{
+   font-family: 'MarkBold';
+   font-size: 40px;
+   line-height: 60px;
+   color: #FFFFFF;
+}
+.candidature .recrutement h3{
+   font-family: 'MarkBold';
+   font-size: 30px;
+   line-height: 47px;
+   color: #75BB21;
+}
+.candidature .recrutement h4{
+   font-family: 'MarkMedium';
+   font-size: 24px;
+   line-height: 36px;
+   color: #FFFFFF;
+}
+.candidature .recrutement ul li {
+   font-family: 'MarkPro';
+   font-size: 24px;
+   line-height: 36px;
+   color: #FFFFFF;
+}
+.candidature .form{
+   padding: 0 0 120px 0;
+}
+.candidature .form button{
+   background-color: #75BB21;
+   padding: 28px 282px 26px 28px !important;
+   text-align: center;
+}
+/* .candidature .form a img{
+   display: block;
+   margin: auto;
+} */
+.candidature .form .form-check {
+   padding-top: 20px;
+}
+.candidature .form .fom-check label span{
+   color: #004366;
+}
+.candidature .form p{
+   font-family:'MarkPro';
+   font-size:21px;
+}
+/* .candidature .form .form-File input{
+   border: none;
+   border-bottom: 1px solid #94A3B8;
+   outline: none;
+  white-space: nowrap;
+  user-select: none;
+  cursor: pointer;
+} */
+@media (max-width:1399px){
+   .candidature .form .form-control{
+      width: 99%;
+   }
+   .candidature .recrutement h2{
+      font-size: 35px;
+   }
+   .candidature .recrutement h3{
+      font-size: 26px;
+   }
+   .candidature .recrutement ul li{
+      font-size: 22px;
+   }
+}
+@media (max-width:1199px){
+   .candidature p {
+      padding: 23px 0 40px 0;
+      font-size: 19px;
+   }
+   .form .form-titre h2{
+      font-size: 34px;
+   }
+   .candidature .recrutement{
+      margin-top: 59px;
+   }
+   .candidature .recrutement h2 {
+      font-size: 29px;
+   }
+   .candidature .recrutement h3 {
+      font-size: 21px;
+   }
+   .candidature .recrutement h4{
+      font-size: 20px;
+   }
+   .candidature .recrutement ul li {
+      font-size: 19px;
+   }
+   .candidature .form p {
+      font-size: 15px;
+   }
+}

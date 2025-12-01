@@ -1,0 +1,83 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Produit Foxy{% endblock %}
+
+{% block body %}
+{% block header%}
+   {% include "layouts/nav.html.twig" %}
+{% endblock%}
+   <!-- switcher_home -->
+   <section class="service_home">
+      <div class="service_titre_home">
+         <h1>Services</h1>
+      </div>
+   </section>
+   <!-- sous menu -->
+{% block header%}
+   {% include "layouts/menu.html.twig" %}
+{% endblock%}
+    <!-- Les consultants de BKSM -->
+   <section class="question">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-5 col-md-12">
+               <img src="images/question.png" alt="question" class="img-fluid">
+            </div>
+            <div class="col-lg-7 col-md-12">
+               <div class="question-text">
+                  <h2>Vous avez une question<span>sur l'un de nos logiciels ?</span></h2>
+                  <p>Une équipe d'experts <span> à votre écoute</span></p>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+<!-- Ans d'expérience -->
+   <section class="experience">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-3  ">
+               <div class="n-ans">
+                  <p>Forte de <span>25</span></p>
+               </div>  
+            </div>
+            <div class="col-lg-2 ">
+               <div class="ans">
+                  <p>Ans <span>d'expérience</span></p>
+               </div>
+            </div>
+            <div class="col-lg-7 col-md-12">
+               <div class="experience-text">
+                  <p>dans la logistique,BK Systèmes accompagne ses clients au quotidien et les aide à résoudre leurs problématiques techniques et/ou fonctionnelles concernant l'utilisation de ses solutions de gestion d'entrepôt et d'approvisionnement. 
+                  Une équipe Support est dédiée pour répondre rapidement aux demandes des clients concernant nos logiciels <span>Speed WMS</span>et<span>Foxy APS.</span> 
+                  </p>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+<!-- service Support --> 
+   <section class="service_support">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-3 col-md-12">
+               <img src="images/service-support.png" alt="service-support" class="img-fluid">
+            </div>
+            <div class="col-lg-9 col-md-12">
+               <h2>Le service Support est ouvert <span>du lundi au vendredi de 8h à 18h.</span></h2>
+               <p>A la demande du client, <span>des astreintes peuvent être mises en place</span> de manière ponctuelle ou permanente.</p>
+               <a href="#">Faire une demande de contact</a>
+            </div>
+         </div>
+      </div>
+   </section>
+       <!-- lancer projet -->
+{% block lancer%}
+   {% include "layouts/lancer.html.twig" %}
+{% endblock%}
+   <!-- footer -->
+   {% block footer%}
+   {% include "layouts/footer.html.twig" %}
+{% endblock%}
+
+{% endblock%}

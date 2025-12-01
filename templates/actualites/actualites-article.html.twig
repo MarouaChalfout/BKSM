@@ -1,0 +1,85 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Actualites Article{% endblock %}
+
+{% block body %}
+{% block header%}
+   {% include "layouts/nav.html.twig" %}
+{% endblock%}
+    <!-- switcher_home -->
+   <section class="actualites_switcher_home">
+      <div class="actualites_titre_switcher_home">
+         <h1>Actualités</h1>
+      </div>
+   </section>
+   <!-- articale -->
+   <section class="articale">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-7 col-sm-12">
+               <h3>{{ actualite.category }} <span>{{ actualite.dateCreation|date('d/m/Y') }}</span></h3>
+               <h2>{{ actualite.titre }}</h2>
+               <p>La nature est un véritable trésor qui nous entoure. Des montagnes majestueuses aux rivières scintillantes, chaque élément de notre environnement a sa propre beauté unique. Dans cet article, nous explorerons quelques-unes des merveilles naturelles les plus impressionnantes à travers le monde. 
+                  <span>Commençons par les forêts tropicales, qui abritent une biodiversité incroyable.</span>
+               </p>
+            </div>
+            <div class="col-lg-5 col-sm-12 text-end">
+               <img src="{{ asset('uploads/actualites/' ~ actualite.image) }}" alt="" class="img-fluid">
+            </div>
+            <div class="col-lg-12">
+               <div class="articale-p">
+                  <p>{{ actualite.contenu|striptags }} </p>
+                 
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+   <section class="actualites-cards">
+      <div class="container">
+         <h2>Articles similaires</h2>
+         {% for actualiteS in actualites %}
+            {% if loop.index0 % 3 == 0 %}
+                <div class="row">
+            {% endif %}
+
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="card border-0">
+                    <img class="card-img-top" src="{{ asset('uploads/actualites/' ~ actualiteS.image) }}" alt="Card image cap">
+                    <div class="card-body">
+                        <h5 class="card-title">{{ actualiteS.category}}<span>{{ actualiteS.dateCreation|date('d/m/Y') }}</span></h5>
+                        <p class="card-text">{{ actualiteS.contenu|striptags|slice(0, 50) ~ '...' }}</p>
+                        <a  href="{{ path('app_Actualites_show',{'id':actualiteS.id})}}">Lire la suite <img src="{{ asset('images/lien.png') }}" alt="link" class="img-fluid"></a>
+                    </div>
+                </div>
+            </div>
+            {% if loop.index0 % 3 == 2 or loop.last %}
+                </div>
+            {% endif %}
+        {% endfor %}
+      </div>
+   </section>
+   <!-- lancer projet -->
+{% block lancer%}
+   {% include "layouts/lancer.html.twig" %}
+{% endblock%}
+   <!-- footer -->
+{% block footer%}
+   {% include "layouts/footer.html.twig" %}
+{% endblock%}
+
+
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+   <script>
+    
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+   </script>
+   
+{% endblock%}

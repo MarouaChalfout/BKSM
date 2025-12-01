@@ -1,0 +1,23 @@
+   {% extends 'base.html.twig'%}
+   {% block sous_menu%}
+   <section class="sous-menu">
+      <div class="container">
+         <nav class="nav menu_pages_desktop d-none d-lg-block">
+            <div class="propos">
+               <ul class="nav-link">
+               <li class="nav-item"><a href="{{ path('app_apropos_specialiste')}}">Spécialiste du WMS </a></li>
+               <li class="nav-item"><a href="{{ path('app_apropos_nos-metiers')}}">Nos métiers </a></li>
+               <li class="nav-item"><a href="{{ path('app_secteurs')}}">SecteursI</a></li>
+            </ul>
+            </div>
+         </nav>
+         <div class="menu_pages_mobile d-block d-lg-none">
+            <select id="menu_pages">
+               <option value="">Spécialiste du WMS </option>
+               <option value="">Nos métiers </option>
+               <option value="">Secteurs</option>
+            </select>
+         </div>
+      </div>
+   </section>
+{% endblock%}

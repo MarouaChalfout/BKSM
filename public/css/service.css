@@ -1,0 +1,932 @@
+@font-face {
+    font-family: 'MarkPro';
+    src: url('../fonts/MarkPro.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'MarkMedium';
+    src: url('../fonts/MarkPro-Medium.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'MarkBold';
+    src: url('../fonts/MarkPro-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'MarkLight';
+    src: url('../fonts/MarkPro-Light.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'MarkThin';
+    src: url('../fonts/MarkPro-Thin.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'MarkExtraLight';
+    src: url('../fonts/MarkPro-ExtraLight.woff') format('woff');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+   margin: 0;
+   padding: 0;
+   min-height: 100vh;
+}
+
+/* header */
+
+header {
+   position: absolute;
+   width: 100%;
+   z-index: 9;
+   padding: 15px 0;
+}
+
+header.scrolled {
+   background: #1a1a1a;
+   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+header .navbar {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   z-index: 5;
+}
+
+
+
+header .navbar-nav {
+   display: flex;
+   flex-direction: row;
+   gap: 47px;
+   align-items: center;
+}
+
+header .nav-item {
+   display: flex;
+   align-items: center;
+}
+
+header .nav-item .nav-link {
+   font-family: 'MarkBold';
+   font-size: 18px;
+   color: #FFFFFF;
+   padding: 0 !important;
+   transition: all 0.3s ease;
+}
+
+
+header .nav-item:last-child .nav-link {
+   background-color: #75BB21;
+   padding: 20px 40px !important;
+   transition: all 0.3s ease;
+}
+
+
+header .nav-item:last-child .nav-link img {
+   padding: 0px 11px 2px 0px;
+}
+
+/* Offcanvas styling for mobile */
+.offcanvas {
+   background-color: #004366;
+   color: white;
+}
+
+.offcanvas-header {
+   padding: 20px;
+}
+
+.offcanvas-title {
+   font-family: 'MarkBold';
+   color: white;
+}
+
+.offcanvas-body .navbar-nav {
+   flex-direction: column;
+   gap: 0;
+}
+
+.offcanvas-body .nav-item {
+   width: 100%;
+   padding: 15px 20px;
+}
+
+.offcanvas-body .nav-link {
+   font-family: 'MarkBold';
+   font-size: 18px;
+   color: white !important;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.offcanvas-body .nav-item:last-child .nav-link {
+   background-color: #75BB21;
+   padding: 15px 20px !important;
+   border-radius: 8px;
+   justify-content: center;
+   margin-top: 10px;
+}
+
+.navbar-toggler {
+   border: none;
+   padding: 0;
+   width: 40px;
+   height: 40px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+.navbar-toggler:focus {
+   box-shadow: none;
+}
+
+.navbar-toggler-icon {
+   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* switcher_home section  */
+.service_switcher_home{
+   height: 100vh;
+   background: url('../images/service-image.png') no-repeat center center;
+   background-size: cover;
+   background-position: center;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+   color: white;
+   padding-top: 80px;
+   height: 700px;
+}
+
+.service_titre_switcher_home {
+   max-width: 800px;
+   padding: 0 20px;
+}
+
+.service_switcher_home  h1 {
+   font-family: 'MarkBold';
+   font-size: 64px;
+   color: #FFFFFF;
+}
+
+.service_switcher_home p {
+   font-size: 1.2rem;
+   margin-bottom: 30px;
+}
+
+/* Responsive header */
+@media (max-width: 1199px) {
+   header .navbar-nav {
+      gap: 25px;
+   }
+   .switcher_home h1{
+      font-size: 53px;
+   }
+   header .nav-item .nav-link {
+      font-size: 12px;
+   }
+}
+
+@media (max-width: 991px) {
+   header .navbar-nav {
+      gap: 15px;
+   }
+   
+   header .nav-item:last-child .nav-link {
+      padding: 15px 25px !important;
+   }
+}
+
+@media (max-width: 767px) {
+   header {
+   
+   padding: 10px 0;
+}
+
+header .navbar-brand img {
+   height: 40px;
+   }
+   
+   .switcher_home h1 {
+      font-size: 2.5rem;
+   }
+}
+
+@media (max-width: 575px) {
+   .switcher_home h1 {
+      font-size: 2rem;
+   }
+   
+   .switcher_home p {
+      font-size: 1rem;
+   }
+   
+   header .nav-item:last-child .nav-link {
+      padding: 12px 20px !important;
+   }
+}
+
+
+
+
+/* sous-menu */
+.sous-menu{
+   padding: 40px 0 100px 0;
+}
+.sous-menu nav ul {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   margin: auto;
+   list-style: none;
+   flex-direction: row;
+   padding-bottom: 30px;
+   border-bottom: 2px solid #C7DCF5;
+   width: 100%;
+}
+.sous-menu nav ul li a{
+   text-decoration: none;
+   position: relative;
+   font-family: 'MarkLight';
+   font-size: 24px;
+   line-height: 32px;
+   color: #000000;
+   padding: 0 10px;
+}
+/* .menu_pages_mobile{
+   display: flex;
+   justify-content: center;
+   position: relative;
+   min-width: 250px;
+   height: 50px;
+} */
+
+.sous-menu nav ul li a:after{
+   content: "";
+   position: absolute;
+   background-color: #75BB21;
+   height: 3px;
+   width: 0;
+   left: 3px;
+   z-index: 5;
+   bottom: -36px;
+   transition: 0.3s;
+}
+.sous-menu nav ul li a:hover:after{
+   width: 100%;
+}
+.sous-menu nav ul li a:hover{
+   font-family: 'MarkBold';
+}
+.sous-menu .menu_pages_mobile select{
+   border: none;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   margin: auto;
+   list-style: none;
+   flex-direction: row;
+   padding-bottom: 30px;
+   border-bottom: 2px solid #C7DCF5;
+   width: 100%;
+   font-family: 'MarkLight';
+   font-size: 24px;
+}
+.sous-menu .menu_pages_mobile select:focus{
+   outline: none !important;
+   box-shadow: none;
+}
+.sous-menu .menu_pages_mobile select option{
+   text-decoration: none;
+   position: relative;
+   font-family: 'MarkLight';
+   font-size: 24px;
+   line-height: 32px;
+   color: #000000;
+   padding: 0 10px;
+}
+
+
+
+/* formation */
+.formation{
+   padding: 110px 0;
+}
+.formation h2 {
+   font-family: 'MarkBold';
+   font-size: 36px;
+   display: block;
+   color: #75BB21;
+   white-space: pre-line;
+   padding-top: 22px;
+
+}
+.offre h2{
+   font-family: 'MarkBold';
+   font-size: 36px;
+   display: block;        
+   color: #75BB21;
+   white-space: pre-line;
+   padding-top: 127px;
+}
+.formation  h2 span,
+.offre h2 span{
+   font-size: 64px;
+   color: #004366;     
+   display: block;         
+   text-indent: 0;   
+   padding: 20px 0 45px 0;        
+}
+.offre p
+{
+   font-family: 'MarkPro';
+   font-size: 16px;
+   color: #3B3B3B;
+}
+.formation  p{
+   font-family:  'MarkMedium';
+   font-size: 16px;
+   color: #3B3B3B;
+}
+.formation .row{
+   padding-top: 50px;
+   padding-bottom: 50px;
+   align-items: center;
+}
+@media (max-width:1379px){
+   .offre .text{
+      padding-left: 20px;
+   }
+   .formation h2 span, .offre h2 span {
+      font-size: 60px;
+   }
+   .formation h2{
+      padding-top: 0;
+   }
+}
+@media (max-width:1191px){
+   .formation h2 span, 
+   .offre h2 span {
+      font-size: 50px;
+   }
+}
+@media (max-width:991px){
+   .offre .row{
+      display: flex;
+      flex-direction: column-reverse; 
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+   }
+}
+
+
+/* formations */
+.formation-standards{
+   background-color: #F3F3F3;
+}
+.formation-standards img{
+   position: relative;
+   top: -34px;
+}
+.formation-standards  h2{
+   font-family: 'MarkBold';
+   font-size: 36px;
+   line-height: 60px;    
+   text-indent: 0;   
+   padding: 20px 0 45px 0;      
+   color: #75BB21;  
+}
+.formation-standards  h2 span{
+   font-size: 48px;
+   color: #004366;
+   display: block;        
+   text-indent: 0;   
+}
+.formation-standards p{
+   font-family:  'MarkMedium';
+   font-size: 16px;
+   color: #3B3B3B;
+}
+.formation-standards .text{
+   padding-left: 47px;
+}
+
+
+
+
+
+.speed_service{
+   padding: 70px 0 0 0 ;
+   background-color: #F3F3F3;
+}
+.foxy_service{
+   background-color: #F3F3F3 ;
+   padding-bottom: 90px ;
+}
+.speed_service ul,
+.foxy_service ul{
+   list-style: none;
+   padding: 0;
+   margin: 0;
+}
+.speed_service ul li,
+.foxy_service ul li {
+   font-family: 'MarkBold';
+   font-size: 18px;
+   color: #1D1D1B;
+   line-height: 27px;
+   display: block;         
+   text-indent: 0;   
+   padding: 0 0 30px  0;     
+}
+.speed_service ul li  span,
+.foxy_service ul li  span {
+   font-family: 'MarkPro';
+   font-size: 16px;
+   display: block;        
+   text-indent: 0;   
+   padding: 20px 0 0 53px; 
+}
+.speed_service .list li span
+{
+   padding: 20px 0 45px 53px; 
+}
+.foxy_service ul li{
+   padding: 0 0 54px 0 ;
+}
+.foxy_service .list li {
+   padding: 0 0 79px 0;
+}
+.speed_service ul li img,
+.foxy_service ul li img{
+   padding-right: 10px;
+}
+/* formatio-type */
+
+.formations-personnalisee{
+   padding: 117px  0 0 0;
+}
+.formations-technique{
+   padding-bottom: 155px;
+}
+.formations-personnalisee ul li,
+.formations-technique ul li{
+   list-style: none;
+   font-family: 'MarkBold';
+   font-size: 36px;
+   color: #75BB21;
+   line-height: 48px;
+   display: block;         
+   text-indent: 0;   
+   padding: 20px 0 30px  0;   
+}
+.formations-personnalisee ul li span,
+.formations-technique ul li span{
+   font-size: 48px;
+   color: #004366;
+   display: block;        
+   text-indent: 0;   
+   padding: 0 0 0 108px;
+}
+.formations-personnalisee p,
+.formations-technique p{
+   font-family: 'MarkMedium';
+   font-size: 16px;
+   color: #3B3B3B;
+   padding: 0 0 22px 0;
+   line-height: 32px;
+}
+.formations-technique p{
+   padding: 43px  0 0 0;
+}
+.formations-personnalisee ul li img,
+.formations-technique ul li img{
+   padding: 0 21px 0 0;
+   position: relative;
+   top: 40px;
+}
+
+/* lancer */
+
+.lancer{
+   background: #004366;
+   padding: 30px 0 0 0;
+   width: 100%;
+}
+.lancer img{
+   position: relative;
+   top: -50px;
+}
+
+.lancer h3{
+   font-family: 'MarkBold';
+   font-size: 40px;
+   padding:23px 0px 9px 0;    
+   color: #FFFFFF;
+}
+.lancer p{
+   font-family: 'MarkPro';
+   font-size: 31px;
+   color: #FFFFFF;
+}
+.lancer a {
+   font-family: 'MarkBold';
+   font-size: 17px;
+   border: #75BB21 2px solid;
+   color: #5BB540;
+   padding: 2px 63px 21px 63px !important;
+   display: inline-block;
+   text-decoration: none;
+   align-items: center;
+   margin-top: 118px;
+   }
+.lancer a img {
+   display: block;
+   top: 19px;
+   margin-left: -44px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* @media (max-width: 1183px) {
+  .lancer h3 {
+   font-size: 26px;
+  }
+  .lancer p {
+   font-size: 23px;
+  }
+  .lancer a {
+   margin: 48px 0 0 20px;
+   padding: 17px 39px 21px 106px !important;
+   font-size: 16px;
+    
+  }
+  .lancer a img {
+   padding: 50px 8px 0px 7px;
+    margin-left: -95px;
+  }
+}
+
+
+@media (max-width: 985px) {
+  .lancer h3 {
+      font-size: 28px;
+      text-align: center;
+  }
+  .lancer p {
+      font-size: 22px;
+      text-align: center;
+  }
+  .lancer img {
+      margin: 0 auto 20px auto;
+      display: block;
+      top: 0;
+  }
+  .lancer a {
+      margin: 40px auto 0 auto;
+      display: block;
+      text-align: center;
+  }
+}
+
+
+@media (max-width: 761px) {
+  .lancer h3 {
+      font-size: 24px;
+  }
+  .lancer p {
+      font-size: 18px;
+  }
+  .lancer a {
+      font-size: 15px;
+      padding: 15px 40px 15px 60px !important;
+  }
+}
+
+
+@media (max-width: 575px) {
+  .lancer {
+      padding: 20px;
+      text-align: center;
+  }
+   .lancer h3 {
+      font-size: 20px;
+      margin-top: -44px;
+    }
+  .lancer p {
+      font-size: 16px;
+  }
+  .lancer img {
+      max-width: 168px;
+      margin: 0 auto 15px auto;
+      top: -44px
+    };
+
+  .lancer a {
+      margin: 20px auto 0 auto;
+      font-size: 14px;
+      padding: 12px 30px !important;
+  }
+  .lancer a img {
+      display: none; 
+  }
+} */
+
+
+
+/* footer */
+.switcher-footer{
+   background: #1f2e35;
+   padding: 70px 0 21px  0;
+}
+.switcher-footer img{
+   padding: 0 0 45px  0;
+}
+.switcher-footer p{
+   color: #fff;
+   font-family: 'MarkPro';
+   font-size: 20px;
+   line-height: 38px;
+}
+
+.switcher-footer .second-row ul{
+   list-style: none;
+}
+
+.switcher-footer .second-row  ul li a{
+   color: #FFFFFF;
+   text-decoration: none;
+   font-family: 'MarkPro';
+   font-size: 16px;;
+   line-height: 35px;
+
+}
+.switcher-footer .second-row h3{
+   font-family: 'MarkBold';
+   font-size: 29px;
+   color: #75bb21;
+   padding: 10px 0 10px 0;
+}
+.switcher-footer .second-row .first-child {
+   line-height: 52px;
+
+}
+.switcher-footer .second-row .first-child img {
+   padding: 0px 12px 9px 0px;
+   margin-left: -46px;
+}
+.switcher-footer .third-row a{
+   font-family: 'MarkBold';
+   font-size: 17px;
+   background: #75bb21;
+   color: #FFFFFF;
+   padding: 25px 39px 21px 112px !important;
+   display: inline-block;
+   text-decoration: none;
+   align-items: center;
+
+}
+.switcher-footer .third-row a img{
+   padding: 0 23px 0px 0;
+   margin-left: -73px;
+}
+.switcher-footer .third-row .images {
+   display: flex;
+   flex-direction: row;
+   padding: 0 10px 0;
+
+}
+.switcher-footer .third-row .images img{
+   padding: 0 10px 0;
+}
+.switcher-footer .copyright a{
+   color: #fff;
+   font-family: 'MarkPro';
+   font-size: 10px;
+   text-decoration: none;
+   /* margin-left: 35px; */
+}
+.switcher-footer .copyright p{
+   color: #fff;
+   font-family: 'MarkPro';
+   font-size: 10px;
+   margin-top: -5px;
+
+}
+.switcher-footer .copyright img{
+   padding: 0 0 0 0;
+   
+}
+
+
+
+
+@media (max-width: 1183px) {
+   .switcher-footer .third-row a{
+      font-size: 14px;
+   }
+   .switcher-footer .third-row a img {
+      padding: 0 14px 0px 0;
+      margin-left: -85px;
+      width: 46px;
+}
+.switcher-footer p {
+
+   font-size: 18px;
+
+}}
+@media (max-width:575px){
+   .switcher-footer img {
+      padding: 0 0 45px 0;
+      display: block;
+      margin: auto;
+}
+
+   .switcher-footer p {
+      font-size: 14px;
+      text-align: center;
+}
+   .switcher-footer .second-row .first-child img {
+      margin-left: -2px;
+      width: 42px;
+}
+.switcher-footer .second-row ul li a {
+
+   font-size: 14px;
+
+}
+}
+
+
+
+  
+/* responsive */
+@media (max-width:1385px){
+   .formation h2 span, .offre h2 span {
+      font-size: 57px;
+      padding: 20px 0 31px 0;
+   }
+   .formation-standards h2{
+      padding: 27px 0 38px 0;
+   }
+   .formations-personnalisee ul li span,
+   .formations-technique ul li span {
+    font-size: 43px;
+   }
+   .lancer h3{
+      font-size: 37px;
+      padding: 5px 0px 9px 0;
+   } 
+   .lancer a{
+      font-size: 12px;
+   }
+   .switcher-footer .third-row a {
+      font-size: 13px;
+   }
+   .navbar-expand-lg .navbar-collapse {
+      display: none !important;
+  }
+
+   .navbar-toggler {
+      display: block !important;
+  }
+}
+
+@media (max-width:1193px){
+   .formation h2 span,
+   .offre h2 span {
+      font-size: 48px;
+   }
+   .offre img{
+      width: 430px;
+   }
+   .formation-standards h2 span {
+      font-size: 42px;
+   }
+   .formation-standards h2 {
+      padding: 19px 0 0px 0;
+   }
+   .lancer a{
+      margin: 53px 0 0 40px;
+   }
+   .lancer a img {
+      padding: 48px 18px 0px 7px;
+      width: 52px;
+   }
+   .lancer h3 {
+      font-size: 35px;
+   }
+   .lancer p {
+      font-size: 28px;
+   }
+   .formations-personnalisee ul li span, 
+   .formations-technique ul li span {
+      padding: 0 0 0 89px;
+   }
+   .formations-personnalisee ul li img, 
+   .formations-technique ul li img {
+      padding:0;
+   }
+   .formations-personnalisee p, 
+   .formations-technique p{
+      font-size: 15px;
+   }
+   .formations-personnalisee ul li, 
+   .formations-technique ul li {
+      font-size: 30px;
+   }
+   .formations-personnalisee ul li span, 
+   .formations-technique ul li span {
+      font-size: 34px;
+   }
+}
+
+@media (max-width:987px){
+   .offre .row {
+      display: flex;
+      flex-direction: column-reverse;
+   }  
+   .offre img,
+   .formation img{
+      display: block;
+      margin: auto;
+   }
+   .offre p {
+      font-size: 22px;
+      padding-bottom: 80px;
+   }
+   .formation {
+      padding: 50px 0;
+   }
+   .formation p {
+      font-size: 22px;
+      padding-bottom: 80px;
+   }
+   .formation-standards img{
+      display: block;
+      margin: auto;
+   }
+   .formation-standards p{
+      font-size: 22px;
+   }
+   .speed .speed-logo img,
+    .foxy .foxy-logo img
+   {
+      display: block;
+      margin: auto;
+      padding-bottom: 79px;
+   }
+   .formations-personnalisee ul li img, 
+   .formations-technique ul li img {
+      padding: 0 0 45px 0;
+   }
+   .formations-personnalisee ul li span, 
+   .formations-technique ul li span{
+      padding: 0;
+   }
+   .formations-technique p {
+    padding: 88px 0 0 0;
+   }
+   .foxy .list li {
+    padding: 0 0 53px 0;
+   }  
+   .lancer .row{
+      display: flex;
+      flex-direction: column;
+   }
+}
+ 
+
+
+
+
+

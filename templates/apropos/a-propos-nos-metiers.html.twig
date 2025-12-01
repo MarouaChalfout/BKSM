@@ -1,0 +1,155 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Nos Metiers{% endblock %}
+
+{% block body %}
+{% block header%}
+   {% include "layouts/nav.html.twig" %}
+{% endblock%}
+    <!-- switcher_home -->
+   <section class="a_propos_switcher_home">
+        <div class="a_propos_titre_switcher_home">
+            <h1>À propos</h1>
+        </div>
+   </section>
+    <!-- sous menu -->
+   {% block sous_menu%}
+      {% include "layouts/propos_menu.html.twig" %}
+   {% endblock%}
+
+   <section class="activite-bksm">
+      <div class="container">
+         <div class="row">
+             <div class="col-12">
+               <div class="image-left">
+                  <img src="{{ asset('images/organisation-img-left.png') }}" alt="organisation-img-left" class="img-fluid">
+               </div>
+               <p>L'activité de BKSM est dédiée à la logistique et plus particulièrement à la gestion des stocks et des entrepôts.</p>
+               <div class="img-right">
+                  <img src="{{ asset('images/organisation-right.png') }}" alt="organisation-right" class="img-fluid">
+                </div>
+            </div>
+         </div>
+      </div>
+   </section>
+   <!-- Notre méthodologie -->
+   <section class="notre-methodologie">
+      <div class="container">
+         <h2>Notre méthodologie</h2>
+         <p>Nous proposons un accompagnement complet dans vos projets.</p>
+         <img src="{{ asset('images/Notre méthodologie.jpg') }}" alt="Notre méthodologie" class="img-fluid">
+         <img src="{{ asset('images/metiers.jpg') }}" alt="metiers" class="img-fluid">
+      </div>
+   </section>
+   <!-- distribution -->
+   <section class="distribution">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-3">
+               <img src="{{ asset('images/La distribution.png') }}" alt="La distribution" class="img-fluid">
+            </div>
+            <div class="col-lg-9">
+               <h2>La distribution</h2>
+               <ul class="p-0">
+                  <li><img src="{{ asset('images/distribution-list.png') }}" alt="distribution-list" class="img-fluid">BKSM distribue Speed WMS, solution de gestion d'entrepôt performante et simple d'utilisation. </li>
+                  <li><img src="{{ asset('images/distribution-list.png') }}" alt="distribution-list" class="img-fluid">Foxy APS pour la gestion des approvisionnements.</li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </section>
+   <!-- L'intégration -->
+    <section class="integration">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-3">
+               <img src="{{ asset("images/L'intégration.png") }}"  alt="L'intégration" class="img-fluid">
+            </div>
+            <div class="col-lg-9">
+               <h2>L'intégration</h2>
+               <p>BKSM est intégrateur des solutions de BK Systèmes. BKSM s'appuie sur une méthode structurée :
+                  <span>lancement projet, formation utilisateurs, étude fonctionelle, paramétrage, recette et accompagnement au démarrage. L'expérience permet d'affirmer que cette démarche de mise en oeuvre garantit la réussite du projet.</span>
+               </p>
+            </div>
+         </div>
+      </div>
+   </section>
+   <!-- La formation -->
+     <section class="metiers-formation">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-3">
+               <img src="{{ asset("images/La formation.png") }}" alt="La formation" class="img-fluid">
+            </div>
+            <div class="col-lg-9">
+               <h2>La formation</h2>
+               <p>Formation utilisateurs
+                  <span>BKSM forme les utilisateurs sur l'outil dans le cadre de la mise en place du projet. Nous réalisons également des missions d’accompagnement dans la mise en œuvre des solutions proposées.</span>
+               </p>
+            </div>
+         </div>
+      </div>
+   </section>
+   <!-- développement -->
+    <section class="developpement">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-3">
+               <img src="{{ asset('images/développement.png') }}" alt="développement" class="img-fluid">
+            </div>
+            <div class="col-lg-9">
+               <h2>Le développement d'applications spécifiques</h2>
+               <p>Nous pouvons vous mettre à disposition des ressources pour la réalisation de développements.
+                  <span>Nous disposons d'une équipe de développeurs pour la réalisation de fonctions spécifiques, que ce soit dans le cadre de la mise en place du WMS Speed, pour la réalisation des interfaces ou pour toute application spécifique concernant les flux logistiques comme de la gestion de planning, de convoyeur, des interfaces avec des bascules ou des outils automatisés de préparation de commande, etc.</span>
+               </p>
+            </div>
+         </div>
+      </div>
+    </section>
+  <!-- conseil -->
+   <section class="conseil">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-3">
+               <img src="{{ asset('images/conseil.png') }}" alt="conseil" class="img-fluid">
+            </div>
+            <div class="col-lg-9">
+               <h2>Le conseil en organisation</h2>
+               <p>En s'appuyant sur les consultants de BK Systèmes, experts en logistique, nous pouvons réaliser pour vous des audits visant à mettre en évidence les axes d'améliorations, tant sur le plan de l'organisation logistique des sites, que sur le plan du système d'information logistique. </p>
+            </div>
+         </div>
+      </div>
+   </section>
+
+
+
+
+
+
+
+
+
+     <!-- lancer projet -->
+{% block lancer%}
+   {% include 'layouts/lancer.html.twig' %}
+{% endblock%}
+ 
+{% block footer%}
+   {% include 'layouts/footer.html.twig'%}
+{% endblock%}
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+   <script>
+    
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+   </script>
+
+
+  
+{% endblock%}

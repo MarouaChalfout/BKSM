@@ -1,0 +1,19 @@
+{% extends 'base.html.twig'%}
+{% block lancer%}
+<section class="lancer">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-3 col-md-12">
+               <img src="{{ asset('images/contact_home.png') }}" alt="contact" class="img-fluid">
+            </div>
+            <div class="col-lg-6 col-md-12">
+               <h3>Vous souhaitez lancer votre projet ?</h3>
+               <p>Nous pouvons prévoir un moment pour en descuter ensemble.</p>
+            </div>
+            <div class="col-lg-3 col-md-12 text-end">
+               <a href="{{ path('app_contact')}}"> <img class="img-fluid" src="{{ asset('images/email.png') }}" alt="email">Nous contacter</a>
+            </div>
+         </div>
+      </div>
+   </section>
+{% endblock%}

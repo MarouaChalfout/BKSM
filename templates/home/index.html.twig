@@ -1,0 +1,24 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}
+    Hello HomeController!
+{% endblock %}
+
+{% block body %}
+
+    {% block header %}
+        {% include 'layouts/nav.html.twig' %}
+    {% endblock %}
+
+    <!-- switcher_home -->
+    <section class="actualites_switcher_home">
+        <div class="actualites_titre_switcher_home">
+            <h1>Références</h1>
+        </div>
+    </section>
+
+    {% block footer %}
+        {% include 'layouts/footer.html.twig' %}
+    {% endblock %}
+
+{% endblock %}

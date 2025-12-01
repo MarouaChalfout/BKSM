@@ -1,0 +1,23 @@
+{% extends 'base.html.twig'%}
+{% block menu%}
+<section class="sous-menu">
+      <div class="container">
+         <nav class="nav menu_pages_desktop d-none d-lg-block">
+            <ul class="nav-link">
+               <li class="nav-item"><a href="#">Intégrateur progiciel </a></li>
+               <li class="nav-item"><a href="#">Audit & Conseil </a></li>
+               <li class="nav-item"><a href="#">Accompagnement SI</a></li>
+               <li class="nav-item"><a href="#">Formation</a></li>
+            </ul>
+         </nav>
+         <div class="menu_pages_mobile d-block d-lg-none">
+            <select id="menu_pages">
+               <option value="">Intégrateur progiciel</option>
+               <option value="">Audit & Conseil</option>
+               <option value="">Accompagnement SI</option>
+               <option value="">Formation</option>
+            </select>
+         </div>
+      </div>
+   </section>
+{% endblock%}

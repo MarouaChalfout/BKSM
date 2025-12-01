@@ -1,0 +1,166 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Service Audit Conseil{% endblock %}
+
+{% block body %}
+{% block header%}
+   {% include "layouts/nav.html.twig" %}
+{% endblock%}
+<!-- switcher_home -->
+   <section class="service_home">
+      <div class="service_titre_home">
+         <h1>Services</h1>
+      </div>
+   </section>
+   <!-- sous menu -->
+{% block header%}
+   {% include "layouts/menu.html.twig" %}
+{% endblock%}
+   <!-- Organisation logistique -->
+   <section class="organisation">
+      <div class="container">
+         <h2>Organisation logistique</h2>
+         <div class="image-left">
+            <img src="images/organisation-img-left.png" alt="organisation-img-left" class="img-fluid">
+         </div>
+         <p>L'expérience et la connaissance marché de BKSM, peut vous faire <span>gagner un temps précieux</span></p>
+         <div class="img-right">
+            <img src="images/organisation-right.png" alt="organisation-right" class="img-fluid">
+         </div>
+      </div>
+   </section>
+   <!-- Les consultants de BKSM -->
+   <section class="consultants">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-5 col-md-12">
+               <img src="images/consultants.png" alt="consultants" class="img-fluid">
+            </div>
+            <div class="col-lg-7 col-md-12">
+               <div class="consultants-text">
+                  <h2>Les consultants de BKSM,<span>experts en logistique,</span></h2>
+                  <p>réalisent pour vous des audits visant à mettre en évidence les axes d'améliorations, tant sur le plan de l'organisation logistique des sites, que sur le plan du système d'information logistique.</p>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+   <!-- Concevoir -->
+   <section class="concevoir">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-7 col-md-12">
+               <div class="concevoir-text">
+                  <h2>Concevoir<span>votre entrepôt</span></h2>
+                  <p>Une étude détaillée, pour la réalisation d’un site performant, conforme à vos besoins. Caractéristiques du bâtiment et critères de localisation, réalisation des appels d’offres fournisseurs et prestataires, assistance à la réalisation…</p>
+               </div>
+            </div>
+            <div class="col-lg-5 col-md-12 text-end">
+               <img src="images/concevoir-image.jpg" alt="Concevoir" class="img-fluid">
+            </div>
+         </div>
+      </div>
+   </section>
+    <!-- Transférer -->
+   <section class="transferer">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-5 col-md-12">
+               <img src="images/Transferer.jpg" alt="Transferer" class="img-fluid">
+            </div>
+             <div class="col-lg-7 col-md-12 ">
+               <div class="transferer-text">
+                  <h2>Transférer<span>votre activité logistique</span></h2>
+                  <p>Déménager vos sites logistiques en toute sérénité.Elaboration d’un budget et d’un planning, identification des contraintes, réalisation des appels d’offre et pilotage du projet</p>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+     <!-- Pourquoi utiliser -->
+   <section class="utiliser">
+      <div class="container">
+         <h2>Pourquoi utiliser <span>notre logiciel Speed WMS ?</span></h2>
+         <div class="row">
+            <div class="col-lg-2 col-md-12">
+               <img src="images/Externaliser.png" alt="Externaliser" class="img-fluid">
+            </div>
+            <div class="col-lg-5 ">
+               <h3>Externaliser <span>votre activité logistique</span></h3>
+            </div>
+            <div class="col-lg-5 col-md-12">
+               <p>Etude de faisabilité, identification des besoins, définition du cahier des charges, élaboration des contrats et sélection du prestataire de service en logistique, organisation du transfert…</p>
+            </div>
+         </div>
+         <div class="row">
+            <div class="col-lg-2 col-md-12">
+               <img src="images/Définir.png" alt="Définir" class="img-fluid">
+            </div>
+            <div class="col-lg-5 ">
+               <h3>Définir <span>votre plan logistique</span></h3>
+            </div>
+            <div class="col-lg-5 col-md-12">
+               <p><span>Elaborer votre stratégie de demain…</span> 
+                  Analyse Supply Chain, définition des objectifs logistiques, choix des axes d’amélioration, proposition d’un plan d’actions… Une fois le plan défini, nous réalisons également la mission d’accompagnement pour la mise en œuvre du plan.
+               </p>
+            </div>
+         </div>
+      </div>
+   </section>
+
+      <!-- Accompagner -->
+   <section class="accompagner">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-6 col-md-12">
+               <div class="accompagner-text">
+                  <h3>Accompagner <span>le changement</span></h3>
+                  <p>Pour maîtriser la communication interne, motiver le personnel, stimuler l’encadrement et améliorer la qualité de service. Pilotage complet des projets, établissement d’un plan directeur d’accompagnement, formation des opérateurs, préparateurs de commandes, caristes…</p>
+               </div>
+            </div>
+            <div class="col-lg-6 col-md-12 text-end">
+               <img src="images/Accompagner.jpg" alt="Accompagner" class="img-fluid">
+            </div>
+         </div>
+      </div>
+   </section>
+      <!-- Construire -->
+   <section class="construire">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-5 col-md-12">
+               <img src="images/Construire.jpg" alt="construire" class="img-fluid">
+            </div>
+             <div class="col-lg-7 col-md-12 ">
+               <div class="construire-text">
+                  <h2>Construire<span>vos tableaux de bord</span></h2>
+                  <p>Connaître vos performances logistiques pour prendre les meilleures décisions. Définition des besoins, réalisation sur la base d’outils du marché.</p>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+    <!-- lancer projet -->
+{% block lancer%}
+   {% include "layouts/lancer.html.twig" %}
+{% endblock%}
+
+{% block footer%}
+    {% include "layouts/footer.html.twig" %}
+{% endblock%}
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+    
+      window.addEventListener('scroll', function() {
+         const header = document.querySelector('header');
+         if (window.scrollY > 50) {
+               header.classList.add('scrolled');
+         } else {
+               header.classList.remove('scrolled');
+         }
+      });
+   </script>
+
+
+{% endblock%}
