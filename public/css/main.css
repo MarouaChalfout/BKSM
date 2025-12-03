@@ -60,6 +60,9 @@ header .navbar {
    align-items: center;
    z-index: 5;
 }
+header .navbar  .navbar-brand img{
+   max-width: 170px;
+}
 header .navbar-nav {
    display: flex;
    flex-direction: row;
@@ -1388,7 +1391,7 @@ header .nav-item:last-child .nav-link img {
 }
 .form .form-group:hover ,
 .form .textarea-group:hover{
-    border-bottom: 2px solid #75BB21;
+   border-bottom: 2px solid #75BB21;
 }
 .form .form-group ,
 .form .textarea-group 
@@ -1436,6 +1439,7 @@ header .nav-item:last-child .nav-link img {
 
 .form button{
    font-family: 'MarkBold';
+   border: none;
    font-size: 18px;
    background: #75bb21;
    color: #FFFFFF;
@@ -3909,10 +3913,6 @@ header .nav-item:last-child .nav-link img {
    padding: 28px 282px 26px 28px !important;
    text-align: center;
 }
-/* .candidature .form a img{
-   display: block;
-   margin: auto;
-} */
 .candidature .form .form-check {
    padding-top: 20px;
 }

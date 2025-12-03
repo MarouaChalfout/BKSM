@@ -1,7 +1,7 @@
 {% extends 'base.html.twig' %}
 
 {% block title %}
-    Hello HomeController!
+    BKSM
 {% endblock %}
 
 {% block body %}
@@ -13,10 +13,163 @@
     <!-- switcher_home -->
     <section class="actualites_switcher_home">
         <div class="actualites_titre_switcher_home">
-            <h1>Références</h1>
+            <h1>L'expertise logistique en toute sérénité.</h1>
         </div>
     </section>
+    <section class="actualites">
+        <div class="container">
+            <div class="row">
+                <div class="titre">
+                    <div class="col-lg-3">
+                        <h2>Actualités</h2>
+                    </div>
+                    <div class="col-lg-9">
+                        <a href="{{ path('app_actualites')}}">Voir l'ensemble</a>
+                    </div>
+                </div>
+            </div>
+            {% for actualiteS in actualites %}
+                {% if loop.index0 % 3 == 0 %}
+                    <div class="row">
+                {% endif %}
 
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="card border-0">
+                        <img class="card-img-top" src="{{ asset('uploads/actualites/' ~ actualiteS.image) }}" alt="Card image cap">
+                        <div class="card-body">
+                            <h5 class="card-title">{{ actualiteS.category}}<span>{{ actualiteS.dateCreation|date('d/m/Y') }}</span></h5>
+                            <p class="card-text">{{ actualiteS.contenu|striptags|slice(0, 50) ~ '...' }}</p>
+                            <a  href="{{ path('app_Actualites_show',{'id':actualiteS.id})}}">Lire la suite <img src="images/lien.png" alt="link" class="img-fluid"></a>
+                        </div>
+                    </div>
+                </div>
+                {% if loop.index0 % 3 == 2 or loop.last %}
+                    </div>
+                {% endif %}
+            {% endfor %}
+                </div>
+                </div>
+            </div>
+        </div>
+   </section>
+
+{# 
+        <h2>Actualités</h2
+        <div class="container d-flex mt-4 p-4">
+            <div class="card mb-3" style="max-width:540px;">
+                <div class="row g-0">
+                    <div class="col-md-6">
+                           <div class="card-body">
+                            <h5 class="card-title">
+                                Data Structures
+                            </h5>
+                            <p class="card-text">
+                                A data structure is a storage that is 
+                                used to store and organize data. 
+                            </p>
+                            <p class="card-text">
+                                <small class="text-muted">
+                                    Last updated now
+                                </small>
+                            </p>
+                        </div>
+                        
+                    </div>
+                    <div class="col-md-6">
+                        <img src=
+   
+                            class="img-fluid rounded-start" alt="...">
+                     
+                    </div>
+                </div>
+            </div>
+
+             <div class="card mb-3" style="max-width:540px;">
+                <div class="row g-0">
+                    <div class="col-md-6">
+                          <div class="card-body">
+                            <h5 class="card-title">
+                                Data Structures
+                            </h5>
+                            <p class="card-text">
+                                A data structure is a storage that is 
+                                used to store and organize data. 
+                            </p>
+                            <p class="card-text">
+                                <small class="text-muted">
+                                    Last updated now
+                                </small>
+                            </p>
+                        </div>
+                       
+                    </div>
+                    <div class="col-md-6">
+                         <img src=
+   
+                            class="img-fluid rounded-start" alt="...">
+                      
+                    </div>
+                </div>
+            </div>
+             <div class="card mb-3" style="max-width:540px;">
+                <div class="row g-0">
+                    <div class="col-md-6">
+                         <div class="card-body">
+                            <h5 class="card-title">
+                                Data Structures
+                            </h5>
+                            <p class="card-text">
+                                A data structure is a storage that is 
+                                used to store and organize data. 
+                            </p>
+                            <p class="card-text">
+                                <small class="text-muted">
+                                    Last updated now
+                                </small>
+                            </p>
+                        </div>
+                       
+                    </div>
+                    <div class="col-md-6">
+                         <img src=
+                            class="img-fluid rounded-start" alt="...">
+                       
+                    </div>
+                </div>
+            </div>
+            <div class="card mb-3" style="max-width:540px;">
+                <div class="row g-0">
+                    <div class="col-md-6">
+                        <img src=
+
+                            class="img-fluid rounded-start" 
+                            alt="...">
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card-body">
+                            <h5 class="card-title">Algorithms</h5>
+                            <p class="card-text">
+                                Algorithm refers to a sequence of 
+                                finite steps to solve a particular problem. 
+                            </p>
+                            <p class="card-text">
+                                <small class="text-muted">
+                                    Last updated now
+                                </small>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    #}
+
+
+    <!-- lancer projet -->
+    {% block lancer %}
+        {% include "layouts/lancer.html.twig" %}
+    {% endblock %}
+     <!-- footer -->
     {% block footer %}
         {% include 'layouts/footer.html.twig' %}
     {% endblock %}

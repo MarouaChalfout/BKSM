@@ -166,7 +166,7 @@
                 <div class="card border-0">
                     <img class="card-img-top" src="{{ asset('uploads/actualites/' ~ actualiteS.image) }}" alt="Card image cap">
                     <div class="card-body">
-                        <h5 class="card-title">#PRESS<span>{{ actualiteS.dateCreation|date('d/m/Y') }}</span></h5>
+                        <h5 class="card-title">{{ actualiteS.category}}<span>{{ actualiteS.dateCreation|date('d/m/Y') }}</span></h5>
                         <p class="card-text">{{ actualiteS.contenu|striptags|slice(0, 50) ~ '...' }}</p>
                         <a  href="{{ path('app_Actualites_show',{'id':actualiteS.id})}}">Lire la suite <img src="images/lien.png" alt="link" class="img-fluid"></a>
                     </div>

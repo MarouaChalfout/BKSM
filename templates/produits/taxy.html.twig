@@ -3,9 +3,9 @@
 {% block title %}Produit Taxy{% endblock %}
 
 {% block body %}
-    {% block header%}
+    {% block header %}
     {% include "layouts/nav.html.twig" %}
-    {% endblock%}
+    {% endblock %}
     <!-- switcher_home -->
     <section class="switcher_home_taxy">
         <div class="titre_switcher_home_taxy">
@@ -19,12 +19,12 @@
             <div class="row">
                 <div class="col-lg-6">
                     <div class="taxy-image-logo">
-                        <img src="images/taxy.png" alt="taxy" class="img-fluid">
+                        <img src="{{ asset('uploads/images/taxy.png') }}" alt="taxy" class="img-fluid">
                     </div>
                 </div>
                 <div class="col-lg-6">
                     <div class="taxy-img">
-                        <img src="images/taxy-logo.png" alt="image-taxy" class="img-fluid">
+                        <img src="{{ asset('uploads/images/taxy-logo.png') }}" alt="image-taxy" class="img-fluid">
                     </div>
                     <h2>est un ensemble d’outils interactifs..</h2>
                     <p>
@@ -49,28 +49,28 @@
             <h2>Le fonctionnement de Taxy</h2>
             <div class="row">
                 <div class="col-lg-4 col-md-6 col-6">
-                    <img class="img-fluid" src="images/fonctionnement-Vector.png" alt="fonctionnement-Vector.png">
+                    <img class="img-fluid" src="{{ asset('uploads/images/fonctionnement-Vector.png') }}" alt="fonctionnement-Vector.png">
                     <h3>Intégration avec Speed WMS et sa fonction TMS </h3>
                 </div>
                 <div class="col-lg-4 col-md-6 col-6">
-                    <img class="img-fluid" src="images/fonctionnement-Vector.png" alt="fonctionnement-Vector.png">
+                    <img class="img-fluid" src="{{ asset('uploads/images/fonctionnement-Vector.png') }}" alt="fonctionnement-Vector.png">
                     <h3>Communication synchrone ou asynchrone avec l’exploitation </h3>
                 </div>
                 
                 <div class="col-lg-4 col-md-6 col-6">
-                    <img class="img-fluid" src="images/fonctionnement-Vector.png" alt="fonctionnement-Vector.png">
+                    <img class="img-fluid" src="{{ asset('uploads/images/fonctionnement-Vector.png') }}" alt="fonctionnement-Vector.png">
                     <h3>Transaction chauffeur ergonomique </h3>
                 </div>
                  <div class="col-lg-4 col-md-6 col-6">
-                    <img class="img-fluid" src="images/fonctionnement-Vector.png" alt="fonctionnement-Vector.png">
+                    <img class="img-fluid" src="{{ asset('uploads/images/fonctionnement-Vector.png') }}" alt="fonctionnement-Vector.png">
                     <h3>Intégration des fonctions de guidage</h3>
                 </div>
                 <div class="col-lg-4 col-md-6 col-6">
-                    <img class="img-fluid" src="images/fonctionnement-Vector.png" alt="fonctionnement-Vector.png">
+                    <img class="img-fluid" src="{{ asset('uploads/images/fonctionnement-Vector.png') }}" alt="fonctionnement-Vector.png">
                     <h3>Traçabilité IOT avec le matériel </h3>
                 </div>
                 <div class="col-lg-4 col-md-6 col-6">
-                    <img class="img-fluid" src="images/fonctionnement-Vector.png" alt="fonctionnement-Vector.png">
+                    <img class="img-fluid" src="{{ asset('uploads/images/fonctionnement-Vector.png') }}" alt="fonctionnement-Vector.png">
                     <h3>Traçabilité des déplacements</h3>
                 </div>
             </div>
@@ -86,7 +86,7 @@
             <div class="decouvrez_taxy_row">
                 <div class="row">
                     <div class="col-lg-3 ">
-                        <img src="images/taxy-decouvrez.png" alt="taxy-decouvrez" class="img-fluid">
+                        <img src="{{ asset('uploads/images/taxy-decouvrez.png') }}" alt="taxy-decouvrez" class="img-fluid">
                         <div class="wms-text">
                             <h4>Découvrez</h4>
                             <p>Taxy</p>
@@ -132,13 +132,13 @@
         </div>
   </section>
   <!-- lancer_section -->
-{% block lancer%}
+{% block lancer %}
    {% include "layouts/lancer.html.twig" %}
-{% endblock%}
+{% endblock %}
 
-{% block footer%}
+{% block footer %}
     {% include "layouts/footer.html.twig" %}
-{% endblock%}
+{% endblock %}
 
 
 

@@ -1,13 +1,13 @@
 {% extends 'base.html.twig'%}
-{% block menu%}
+{% block menu %}
 <section class="sous-menu">
       <div class="container">
          <nav class="nav menu_pages_desktop d-none d-lg-block">
             <ul class="nav-link">
-               <li class="nav-item"><a href="#">Intégrateur progiciel </a></li>
-               <li class="nav-item"><a href="#">Audit & Conseil </a></li>
-               <li class="nav-item"><a href="#">Accompagnement SI</a></li>
-               <li class="nav-item"><a href="#">Formation</a></li>
+               <li class="nav-item"><a href="{{ path('app_service_integrateur_progiciel ')}}">Intégrateur progiciel </a></li>
+               <li class="nav-item"><a href="{{ path('app_service_audit')}}">Audit & Conseil </a></li>
+               <li class="nav-item"><a href="{{ path('app_service_accompagnement')}}">Accompagnement SI</a></li>
+               <li class="nav-item"><a href="{{ path('app_service_formation')}}">Formation</a></li>
             </ul>
          </nav>
          <div class="menu_pages_mobile d-block d-lg-none">
@@ -20,4 +20,4 @@
          </div>
       </div>
    </section>
-{% endblock%}
+{% endblock %}

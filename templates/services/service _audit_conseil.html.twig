@@ -3,9 +3,9 @@
 {% block title %}Service Audit Conseil{% endblock %}
 
 {% block body %}
-{% block header%}
+{% block header %}
    {% include "layouts/nav.html.twig" %}
-{% endblock%}
+{% endblock %}
 <!-- switcher_home -->
    <section class="service_home">
       <div class="service_titre_home">
@@ -13,19 +13,19 @@
       </div>
    </section>
    <!-- sous menu -->
-{% block header%}
+{% block header %}
    {% include "layouts/menu.html.twig" %}
-{% endblock%}
+{% endblock %}
    <!-- Organisation logistique -->
    <section class="organisation">
       <div class="container">
          <h2>Organisation logistique</h2>
          <div class="image-left">
-            <img src="images/organisation-img-left.png" alt="organisation-img-left" class="img-fluid">
+            <img src="{{ asset('uploads/images/organisation-img-left.png') }}" alt="organisation-img-left" class="img-fluid">
          </div>
          <p>L'expérience et la connaissance marché de BKSM, peut vous faire <span>gagner un temps précieux</span></p>
          <div class="img-right">
-            <img src="images/organisation-right.png" alt="organisation-right" class="img-fluid">
+            <img src="{{ asset('uploads/images/organisation-right.png') }}" alt="organisation-right" class="img-fluid">
          </div>
       </div>
    </section>
@@ -34,7 +34,7 @@
       <div class="container">
          <div class="row">
             <div class="col-lg-5 col-md-12">
-               <img src="images/consultants.png" alt="consultants" class="img-fluid">
+               <img src="{{ asset('uploads/images/consultants.png') }}" alt="consultants" class="img-fluid">
             </div>
             <div class="col-lg-7 col-md-12">
                <div class="consultants-text">
@@ -56,7 +56,7 @@
                </div>
             </div>
             <div class="col-lg-5 col-md-12 text-end">
-               <img src="images/concevoir-image.jpg" alt="Concevoir" class="img-fluid">
+               <img src="{{ asset('uploads/images/concevoir-image.jpg') }}" alt="Concevoir" class="img-fluid">
             </div>
          </div>
       </div>
@@ -66,7 +66,7 @@
       <div class="container">
          <div class="row">
             <div class="col-lg-5 col-md-12">
-               <img src="images/Transferer.jpg" alt="Transferer" class="img-fluid">
+               <img src="{{ asset('uploads/images/Transferer.jpg') }}" alt="Transferer" class="img-fluid">
             </div>
              <div class="col-lg-7 col-md-12 ">
                <div class="transferer-text">
@@ -83,7 +83,7 @@
          <h2>Pourquoi utiliser <span>notre logiciel Speed WMS ?</span></h2>
          <div class="row">
             <div class="col-lg-2 col-md-12">
-               <img src="images/Externaliser.png" alt="Externaliser" class="img-fluid">
+               <img src="{{ asset('uploads/images/Externaliser.png') }}" alt="Externaliser" class="img-fluid">
             </div>
             <div class="col-lg-5 ">
                <h3>Externaliser <span>votre activité logistique</span></h3>
@@ -94,7 +94,7 @@
          </div>
          <div class="row">
             <div class="col-lg-2 col-md-12">
-               <img src="images/Définir.png" alt="Définir" class="img-fluid">
+               <img src="{{ asset('uploads/images/Définir.png') }}" alt="Définir" class="img-fluid">
             </div>
             <div class="col-lg-5 ">
                <h3>Définir <span>votre plan logistique</span></h3>
@@ -119,7 +119,7 @@
                </div>
             </div>
             <div class="col-lg-6 col-md-12 text-end">
-               <img src="images/Accompagner.jpg" alt="Accompagner" class="img-fluid">
+               <img src="{{ asset('uploads/images/Accompagner.jpg') }}" alt="Accompagner" class="img-fluid">
             </div>
          </div>
       </div>
@@ -129,7 +129,7 @@
       <div class="container">
          <div class="row">
             <div class="col-lg-5 col-md-12">
-               <img src="images/Construire.jpg" alt="construire" class="img-fluid">
+               <img src="{{ asset('uploads/images/Construire.jpg') }}" alt="construire" class="img-fluid">
             </div>
              <div class="col-lg-7 col-md-12 ">
                <div class="construire-text">
@@ -141,13 +141,13 @@
       </div>
    </section>
     <!-- lancer projet -->
-{% block lancer%}
+{% block lancer %}
    {% include "layouts/lancer.html.twig" %}
-{% endblock%}
+{% endblock %}
 
-{% block footer%}
+{% block footer %}
     {% include "layouts/footer.html.twig" %}
-{% endblock%}
+{% endblock %}
 
  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
     <script>
@@ -163,4 +163,4 @@
    </script>
 
 
-{% endblock%}
+{% endblock %}

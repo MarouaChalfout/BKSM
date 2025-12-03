@@ -1,65 +1,54 @@
-{% extends 'base.html.twig' %}
+{% extends 'base.html.twig' %} {% block title %}Secteurs{% endblock %} {% block
+body %} {% block header%} {% include "layouts/nav.html.twig" %} {% endblock%}
 
-{% block title %}Secteurs{% endblock %}
+<!-- switcher_home -->
+<section class="a_propos_switcher_home">
+    <div class="a_propos_titre_switcher_home">
+        <h1>À propos</h1>
+    </div>
+</section>
+<!-- sous menu -->
+{% block sous_menu%} {% include "layouts/propos_menu.html.twig" %} {% endblock%}
 
-{% block body %}
-{% block header%}
-   {% include "layouts/nav.html.twig" %}
-{% endblock%}
-    
-    <!-- switcher_home -->
-   <section class="a_propos_switcher_home">
-        <div class="a_propos_titre_switcher_home">
-            <h1>À propos</h1>
-        </div>
-   </section>
-    <!-- sous menu -->
-   {% block sous_menu%}
-      {% include "layouts/propos_menu.html.twig" %}
-   {% endblock%}
-   
-   <!-- secteurs -->
-   <section class="secteurs">
-      <div class="container">
-         {% for secteur in secteurs %}
-            {% if loop.index0 % 4 == 0 %}
-                  <div class="row">
+<!-- secteurs -->
+<section class="secteurs">
+    <div class="container">
+        {% for secteur in secteurs %} {% if loop.index0 % 4 == 0 %}
+        <div class="row">
             {% endif %}
 
             <div class="col-lg-3 col-md-6 col-sm-12">
-               <div class="card border-0">
-                  <img src="{{ asset('uploads/Secteurs/' ~ secteur.image) }}" class="card-img-top img-fluid" alt="{{ secteur.titre ?? 'secteur' }}">
-                     <div class="card-body ">
-                        <h5 class="card-title">{{secteur.titre}}</h5>
-                     </div>
-                  </div>
+                <div class="card border-0">
+                    <img
+                        src="{{ asset('uploads/Secteurs/' ~ secteur.image) }}"
+                        class="card-img-top img-fluid"
+                        alt="{{ secteur.titre ?? 'secteur' }}"
+                    />
+                    <div class="card-body">
+                        <h5 class="card-title">{{ secteur.titre }}</h5>
+                    </div>
+                </div>
             </div>
 
             {% if loop.index0 % 4 == 3 or loop.last %}
-                  </div>
-            {% endif %}
-         {% endfor %}
-      </div>
+        </div>
+        {% endif %} {% endfor %}
+    </div>
 </section>
+<!-- lancer projet -->
+{% block lancer%} {% include "layouts/lancer.html.twig" %} {% endblock%} {%
+block footer%} {% include "layouts/footer.html.twig" %} {% endblock%}
 
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    window.addEventListener("scroll", function () {
+        const header = document.querySelector("header");
+        if (window.scrollY > 50) {
+            header.classList.add("scrolled");
+        } else {
+            header.classList.remove("scrolled");
+        }
+    });
+</script>
 
-{% block footer%}
-   {% include "layouts/footer.html.twig" %}
-{% endblock%}
-
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
-    <script>
-    
-        window.addEventListener('scroll', function() {
-            const header = document.querySelector('header');
-            if (window.scrollY > 50) {
-                header.classList.add('scrolled');
-            } else {
-                header.classList.remove('scrolled');
-            }
-        });
-    </script>
-
-   
 {% endblock%}

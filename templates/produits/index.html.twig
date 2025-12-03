@@ -3,9 +3,9 @@
 {% block title %}Produit Foxy{% endblock %}
 
 {% block body %}
-{% block header%}
+{% block header %}
    {% include "layouts/nav.html.twig" %}
-{% endblock%}
+{% endblock %}
    <!-- switcher_home -->
    <section class="switcher_home_produits">
       <div class="titre_switcher_home_produits">
@@ -18,12 +18,12 @@
          <div class="row">
             <div class="col-lg-6">
                <div class="marck-img">
-                  <img class="img-fluid" src="images/Maskgroup.png" alt="Maskgroup">
+                  <img class="img-fluid" src="{{ asset('uploads/images/Maskgroup.png') }}" alt="Maskgroup">
                </div>
             </div>
             <div class="col-lg-6">
                <div class="speed-img">
-                  <img class="img-fluid" src="images/Mode_Isolation.png" alt="Mode_Isolation">
+                  <img class="img-fluid" src="{{ asset('uploads/images/Mode_Isolation.png') }}" alt="Mode_Isolation">
                </div>
                <div class="marck-text">
                   <h2>est un logiciel de gestion d'entrepôt.</h2>
@@ -43,62 +43,61 @@
          <h2>POINTS FORTS DE SPEED WMS</h2>
          <ul class="icon-column">
             <li>
-               <img class="img-fluid" src="images/performant.png" alt="icon1">
+               <img class="img-fluid" src="{{ asset('uploads/images/performant.png') }}" alt="icon1">
                <h3>Performant</h3>
             </li>
             <li>
-               <img class="img-fluid" src="images/qualite-frame.png" alt="icon2">
+               <img class="img-fluid" src="{{ asset('uploads/images/qualite-frame.png') }}" alt="icon2">
                <h3>Améliorela qualité</h3>
             </li>
             <li>
-               <img class="img-fluid" src="images/coûts-frame.png" alt="icon3">
+               <img class="img-fluid" src="{{ asset('uploads/images/coûts-frame.png') }}" alt="icon3">
                <h3>Réduit les coûts</h3>
             </li>
             <li>
-               <img class="img-fluid" src="images/Ergonomique-frame .png" alt="icon4">
+               <img class="img-fluid" src="{{ asset('uploads/images/Ergonomique-frame .png') }}" alt="icon4">
                <h3>Ergonomique</h3>
             </li>
             <li>
-               <img class="img-fluid" src="images/Mise en œuvre-frame.png" alt="icon5">
+               <img class="img-fluid" src="{{ asset('uploads/images/Mise en œuvre-frame.png') }}" alt="icon5">
                <h3>Mise en œuvre rapide</h3>
             </li>
             <li>
-               <img class="img-fluid" src="images/utilisation-frame.png" alt="icon6">
+               <img class="img-fluid" src="{{ asset('uploads/images/utilisation-frame.png') }}" alt="icon6">
                <h3>Simple d’utilisation</h3>
             </li>
             <li>
-               <img class="img-fluid" src="images/Personnalisation-frame.png" alt="icon7">
+               <img class="img-fluid" src="{{ asset('uploads/images/Personnalisation-frame.png') }}" alt="icon7">
                <h3>Personnalisation</h3>
             </li>
             <li>
-               <img class="img-fluid" src="images/Evolutif-frame.png" alt="icon8">
+               <img class="img-fluid" src="{{ asset('uploads/images/Evolutif-frame.png') }}" alt="icon8">
                <h3>Evolutif</h3>
             </li>
             <li>
-               <img class="img-fluid" src="images/Interface-frame.png" alt="icon9">
+               <img class="img-fluid" src="{{ asset('uploads/images/Interface-frame.png') }}" alt="icon9">
                <h3>Interface ouverte</h3>
             </li>
             <li>
-               <img class="img-fluid" src="images/Adaptable-frame.png" alt="icon10">
+               <img class="img-fluid" src="{{ asset('uploads/images/Adaptable-frame.png') }}" alt="icon10">
                <h3>Adaptable</h3>
             </li>
          </ul>
       </div>
    </section>
-   <!-- WMS solution -->
+
     <section class="solution">
       <div class="container">
          <div class="row">
-   <!-- wms-text -->
+ 
             <div class="col-lg-7">
                <div class="wms-text">
                   <h4>Speed WMS</h4>
                   <p>Une solution personnalisable pour tous les environnements logistiques</p>
                </div>
             </div>
-   <!-- wms-img -->
             <div class="col-lg-5 text-end">
-               <img class="img-fluid" src="images/wms.png" alt="wms">
+               <img class="img-fluid" src="{{ asset('uploads/images/wms.png') }}" alt="wms">
             </div>
          </div>
          <!-- wms icon with text -->
@@ -108,17 +107,17 @@
             <!-- vector1 -->
             <div class="row">
                <div class="col-md-4">
-                  <img class="img-fluid" src="images/Vector.png" alt="vector">
+                  <img class="img-fluid" src="{{ asset('uploads/images/Vector.png') }}" alt="vector">
                   <h3>Flexibilité</h3>
                   <p>Speed WMS s’interface avec tout ERP et tout SI spécifique existant, avec les sites e-commerce (Prestashop, Magento...) et tout processus de mécanisation. Vous ajustez le paramétrage en fonction de l’évolution de votre activité.</p> 
                </div>
                <div class="col-md-4">
-                  <img class="img-fluid" src="images/Vector.png" alt="vector">
+                  <img class="img-fluid" src="{{ asset('uploads/images/Vector.png') }}" alt="vector">
                   <h3>Accessibilité</h3>
                   <p>L’ensemble du paramétrage est conçu de manière à rester dans la logique de l’opérateur, à simplifier la compréhension du processus et à alléger la maintenance.</p>
                </div>
                <div class="col-md-4">
-                  <img class="img-fluid" src="images/Vector.png" alt="vector">
+                  <img class="img-fluid" src="{{ asset('uploads/images/Vector.png') }}" alt="vector">
                   <h3>Ergonomie</h3>
                   <p>Speed WMS est un logiciel de gestion d'entrepôt facile à utiliser: organisation de l’affichage standard pour un repérage rapide, navigation logique, graphisme agréable, rapidité d’exécution des fonctionnalités.</p>
                </div>
@@ -126,17 +125,17 @@
             <!-- vector2 -->
              <div class="row">
                <div class="col-md-4">
-                  <img class="img-fluid" src="images/Vector.png" alt="vector">
+                  <img class="img-fluid" src="{{ asset('uploads/images/Vector.png') }}" alt="vector">
                   <h3>Évolution</h3>
                   <p>La technologie choisie pour le développement de Speed WMS garantie la prise en compte des évolutions des systèmes sans remise en cause de l'application, ni des personnalisations.</p> 
                </div>
                <div class="col-md-4">
-                  <img class="img-fluid" src="images/Vector.png" alt="vector">
+                  <img class="img-fluid" src="{{ asset('uploads/images/Vector.png') }}" alt="vector">
                   <h3>Adaptable</h3>
                   <p>Quel que soit votre secteur d’activité, Speed WMS s’adapte réellement à votre métier</p>
                </div>
                <div class="col-md-4">
-                  <img class="img-fluid" src="images/Vector.png" alt="vector">
+                  <img class="img-fluid" src="{{ asset('uploads/images/Vector.png') }}" alt="vector">
                   <h3 class="last">Agile</h3>
                   <p>Quel que soit votre secteur d’activité, Speed WMS s’adapte réellement à votre métier</p>
                </div>
@@ -146,35 +145,35 @@
       </div>
       </div>
    </section>
-   <!-- rapidite section -->
+
    <section class="rapidite">
       <div class="container">
          <div class="row ">
             <div class="col-lg-4">
-               <img class="img-fluid img" src="images/rapidité.jpg" alt="rapidite">
+               <img class="img-fluid img" src="{{ asset('uploads/images/rapidité.jpg') }}" alt="rapidite">
             </div>
             <div class="col-lg-8">
                <div class="image-left">
-                  <img src="images/organisation-img-left.png" alt="organisation-img-left" class="img-fluid">
+                  <img src="{{ asset('uploads/images/organisation-img-left.png') }}" alt="organisation-img-left" class="img-fluid">
                </div>
                <h2>La rapidité de mis en œuvre et la vitesse</h2>
                <p>avec laquelle les utilisateurs se l’approprient, bousculent les standards du marché.</p>
                <div class="img-right">
-                  <img src="images/organisation-right.png" alt="organisation-right" class="img-fluid">
+                  <img src="{{ asset('uploads/images/organisation-right.png') }}" alt="organisation-right" class="img-fluid">
                </div>
             </div>
          </div>
       </div> 
    </section>
    
-<!-- preparation des commandes section -->
+
    <section class="commandes">
    <div class="container">
    <!-- row1 -->
       <div class="row-maitriser">
          <div class="row">
             <div class="col-lg-5">
-               <img class="img-fluid" src="images/maitriser.jpg" alt="Maîtriser">
+               <img class="img-fluid" src="{{ asset('uploads/images/maitriser.jpg') }}" alt="Maîtriser">
             </div>
             <div class="col-lg-7 ">
                <h2>Maîtriser et piloter les activités logistiques</h2>
@@ -191,7 +190,7 @@
                <p>Ajuster les stocks au plus près des besoins, anticiper, assurer une traçabilité sans faille des expéditions et offrir une information de suivi en temps réel aux clients sont désormais les pré-requis essentiels d’une supply chain efficiente. Au travers d’un outil digital agile et précis, ces exigences sont assurées au quotidien.</p>
             </div>
             <div class="col-lg-5">
-               <img class="img-fluid" src="images/Fiabiliser.jpg" alt="Fiabiliser">
+               <img class="img-fluid" src="{{ asset('uploads/images/Fiabiliser.jpg') }}" alt="Fiabiliser">
             </div>
          </div>
       </div>
@@ -200,7 +199,7 @@
       <div class="row-accroitre">
          <div class="row">
             <div class="col-lg-5">
-               <img class="img-fluid" src="images/Accroître.jpg" alt="Accroître">
+               <img class="img-fluid" src="{{ asset('uploads/images/Accroître.jpg') }}" alt="Accroître">
             </div>
             <div class="col-lg-7">
                <h2>Accroître la productivité</h2>
@@ -218,7 +217,7 @@
                <p>Personnalisation produit, délais de livraison raccourcis, suivi en temps réel des livraisons, le niveau de services attendu par les entreprises ne cesse de croître. La maîtrise des process en entrepôt, la traçabilité des données et la productivité des opérations permises par le logiciel WMS sont au cœur de la satisfaction client.</p>
             </div>
             <div class="col-lg-5">
-               <img class="img-fluid" src="images/Améliorer.jpg" alt="Améliorer">
+               <img class="img-fluid" src="{{ asset('uploads/images/Améliorer.jpg') }}" alt="Améliorer">
             </div>
          </div>
       </div>
@@ -228,7 +227,7 @@
       <div class="row-adapter">
          <div class="row">
             <div class="col-lg-5">
-               <img class="img-fluid" src="images/S'adapter.jpg" alt="S'adapter">
+               <img class="img-fluid" src="{{ asset('uploads/images/Sadapter.jpg') }}" alt="S'adapter">
             </div>
             <div class="col-lg-7">
                <h2>S'adapter à la fluctuation de l'activité logistique</h2>
@@ -238,13 +237,13 @@
       </div>
   </section>
 
-  <!-- section decouvrez -->
+ 
 
   <section class="decouvrez">
    <div class="container">
       <div class="row">
          <div class="col-lg-3 text-center">
-            <img src="images/decouvrez.png" alt="Decouvrez" class="img-fluid">
+            <img src="{{ asset('uploads/images/decouvrez.png') }}" alt="Decouvrez" class="img-fluid">
             <h2>
                <span>Découvrez</span>
                <b>Speed</b> 
@@ -345,13 +344,13 @@
    </div>
   </section>
   <!-- lancer projet -->
-{% block lancer%}
+{% block lancer %}
    {% include "layouts/lancer.html.twig" %}
-{% endblock%}
+{% endblock %}
 
-{% block footer%}
+{% block footer %}
    {% include "layouts/footer.html.twig" %}
-{% endblock%}
+{% endblock %}
 
 
 
@@ -368,4 +367,5 @@
          }
       });
    </script>
-{% endblock%}
+
+{% endblock %}

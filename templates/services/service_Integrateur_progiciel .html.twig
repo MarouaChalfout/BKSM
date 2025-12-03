@@ -3,9 +3,9 @@
 {% block title %}Produit Foxy{% endblock %}
 
 {% block body %}
-{% block header%}
+{% block header %}
    {% include "layouts/nav.html.twig" %}
-{% endblock%}
+{% endblock %}
    <!-- switcher_home -->
    <section class="service_home">
       <div class="service_titre_home">
@@ -13,15 +13,15 @@
       </div>
    </section>
    <!-- sous menu -->
-{% block header%}
+{% block menu %}
    {% include "layouts/menu.html.twig" %}
-{% endblock%}
+{% endblock %}
     <!-- Les consultants de BKSM -->
    <section class="question">
       <div class="container">
          <div class="row">
             <div class="col-lg-5 col-md-12">
-               <img src="images/question.png" alt="question" class="img-fluid">
+               <img src="{{ asset('uploads/images/question.png') }}" alt="question" class="img-fluid">
             </div>
             <div class="col-lg-7 col-md-12">
                <div class="question-text">
@@ -61,7 +61,7 @@
       <div class="container">
          <div class="row">
             <div class="col-lg-3 col-md-12">
-               <img src="images/service-support.png" alt="service-support" class="img-fluid">
+               <img src="{{ asset('uploads/images/service-support.png') }}" alt="service-support" class="img-fluid">
             </div>
             <div class="col-lg-9 col-md-12">
                <h2>Le service Support est ouvert <span>du lundi au vendredi de 8h à 18h.</span></h2>
@@ -72,12 +72,12 @@
       </div>
    </section>
        <!-- lancer projet -->
-{% block lancer%}
+{% block lancer %}
    {% include "layouts/lancer.html.twig" %}
-{% endblock%}
+{% endblock %}
    <!-- footer -->
-   {% block footer%}
+   {% block footer %}
    {% include "layouts/footer.html.twig" %}
-{% endblock%}
+{% endblock %}
 
-{% endblock%}
+{% endblock %}
